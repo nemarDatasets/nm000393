@@ -1,0 +1,186 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jan Cimbalnik": {
+      "orcid": "0000-0001-6670-6717"
+    },
+    "Jaromir Dolezal": {},
+    "Cagdas Topcu": {
+      "orcid": "0000-0002-7504-0192"
+    },
+    "Michal Lech": {},
+    "Victoria S. Marks": {
+      "orcid": "0000-0003-4417-4240"
+    },
+    "Boney Joseph": {},
+    "Martin Dobias": {
+      "orcid": "0000-0001-7393-2085"
+    },
+    "Jamie Van Gompel": {
+      "orcid": "0000-0001-8087-7870"
+    },
+    "Gregory Worrell": {
+      "orcid": "0000-0003-2916-0553"
+    },
+    "Michal T. Kucewicz": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.34808/5jn0-ay82",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/gt4x-vp55",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/927n-k894",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/9f64-hj06",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/swvv-xy65",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/vwen-sc09",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/dcb2-f051",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/3dbw-w139",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/hf2p-8j17",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/1f05-ec69",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/vebc-sp72",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/jqdt-6g23",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/dy4m-1k48",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/yc7d-bc55",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/dbza-ff02",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.34808/tnh7-qp05",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-021-01099-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000393",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000393",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.34808/vjt9-vk46",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Neurophysiological mapping and stimulation of the human brain for memory enhancement (funding listed on the mostwiedzy.pl records)"
+    }
+  ],
+  "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Kucewicz lab, mostwiedzy.pl MC_00xx collection)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1.01 TB (290 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".gz",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic and Wroclaw Medical University, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset aggregates 16 subjects and 100 runs from the mostwiedzy.pl collection of per-patient records, with 32 kHz iEEG, TTL-annotated task events and 150 Hz gaze and pupil data.",
+  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch screen (1680x1050 px) at about 60 cm viewing distance. Source MEF3 sessions were losslessly converted to BrainVision format, and eye-tracker channels were saved as physio TSV files.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "memory"
+    },
+    {
+      "term": "pupillometry"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "free recall"
+    },
+    {
+      "term": "saccades"
+    }
+  ],
+  "source_hash": "afb39b49bfcd18846333652882652c5309b0c05ee34690ee5cb7f934768028b3"
+}
