@@ -1,0 +1,51 @@
+# Intracranial EEG with pupillometry during memory and eye-movement tasks (Kucewicz lab collection)
+
+Stereo-EEG from epilepsy patients undergoing invasive monitoring (Mayo Clinic, Rochester MN, USA, and Wroclaw Medical
+University, Poland) performing a battery of tasks with simultaneous gaze tracking and pupillometry: free recall (FR),
+paired-associate learning (PAL), smooth pursuit (SP) and anti/pro-saccade (AP). This package reconstructs the
+mostwiedzy.pl ("Bridge of Data", Gdansk University of Technology) collection "Invasive electrophysiological patient
+recordings from the human brain during memory tasks with pupilometry" (records MC_002 ... MC_0024, one patient per record,
+16 of its 17 records, license CC BY; see "Excluded source records" below) into one BIDS dataset: 16 subjects, 100 runs.
+
+Data descriptor: Cimbalnik J. et al. (2022) Intracranial electrophysiological recordings from the human brain during memory
+tasks with pupillometry. Scientific Data 9:6. https://doi.org/10.1038/s41597-021-01099-z (covers sub-003..sub-012).
+Analysis code: https://gitlab.com/brainandmindlab/memory_encoding
+
+## Recording (data descriptor)
+iEEG at 32 kHz (Neuralynx amplifier) from depth electrodes (AdTech, PMT; 5-10 mm spacing), TTL-annotated task events,
+i4tracking eye tracker (Medicton) at up to 150 Hz (gaze coordinates in px, pupil size in px^2), 24-inch screen 1680x1050 px,
+viewing distance about 60 cm. Data were de-identified by the authors during conversion to MEF3.
+
+## Conversion
+- Source per run: MEF3 session (`*_ieeg.mefd`, password-protected; the password is published by the authors in their public
+  analysis code) plus BIDS sidecars. The MEF files are **not** republished here: their decrypted metadata contain real
+  recording timestamps and a site/subject field.
+- `*_ieeg.vhdr/.eeg/.vmrk`: all 32 kHz channels, stored as the original MEF integer codes with resolution = MEF units
+  conversion factor (uV) of each channel; lossless (verified on random windows of every run). INT_16 where all codes fit.
+- `*_recording-eyetracker_physio.tsv.gz/.json`: the 150 Hz eye-tracker channels (left/right pupil size and gaze, screen
+  coordinates), values as decoded from MEF, StartTime 0 = first iEEG sample per the MEF time base.
+- `*_scans.tsv` acq_time: year and month of the recording with day set to 01 (time of day kept); no other dates.
+- **Speech audio left out:** free-recall/paired-associate runs contain a 44.1 kHz microphone channel with the participants'
+  spoken responses. It is identifying voice (not pitch-shifted) and the source exposes it only inside password-protected
+  MEF files, so it is not republished here (channels listed per run in the conversion reports). Event markers of the
+  vocalisations (from the source events.tsv) are kept. Obtain the audio from the mostwiedzy.pl records if needed.
+- events/channels/electrodes/coordsystem: from the source records (channels.tsv rows of the excluded audio channels dropped). `SamplingFrequency` and `RecordingDuration` in ieeg.json
+  were filled from the MEF data (the source sidecars had -1 and 0). The institution postal field was dropped.
+- participants.tsv: source record and DOI per subject; vision aids, interpupillary distance and psychiatric comorbidity from
+  Table 1 of the data descriptor (sub-003..sub-012). Age and sex are not released by the source.
+
+## Ethics approval
+- mostwiedzy.pl records MC_002 ... MC_0024, field "Ethical papers" (identical on all 17 records), verbatim:
+  > IRB 10390.007 (Mayo Clinic), KB 564/2019 (Medical University of Wroclaw)
+- Cimbalnik et al. (2022) Sci Data 9:6, Methods, "Ethics declaration" (covers the Mayo Clinic patients), verbatim:
+  > Data were collected from patients at Mayo Clinic in accordance with the research protocol approved by the local IRB (15-006530). Informed consent was obtained from each participant and all procedures were performed in accordance with the relevant guidelines and regulations approved by the Mayo Clinic IRB.
+
+## Channel-level notes (from the conversion reports)
+- `sub-006_ses-001_task-PAL_run-01`: 64 of 128 channels end early in the source (same start, same sample clock); the run is written up to the shortest channel (67543522 of 68735970 samples), so the last 37.3 s of the longer channels are not included.
+- `sub-009_ses-001_task-PAL_run-02`: MEF channel LX_04 contains no samples in the source (listed in the source channels.tsv); not written and dropped from channels.tsv.
+- `sub-009_ses-001_task-FR_run-02`: LX_04 ends early in the source (27752788 of 54238324 samples, 867.3 of 1694.9 s, same start); left out of this run (and its channels.tsv) so that all other channels keep their full length.
+- `sub-021_ses-001_task-AP_run-01`: channels carry different MEF units conversion factors in the source; each channel keeps its own resolution in the .vhdr (lossless): 0.0122074 uV/code: 2 channels (RC_03, RC_04); 0.0305185 uV/code: 111 channels (RA_01, RA_10, RPO_12, RK_01, RK_02, RK_03, ...); 0.152593 uV/code: 15 channels (RB_04, RB_05, RB_06, RB_07, RB_08, RB_09, ...).
+- `sub-021_ses-001_task-SP_run-01`: channels carry different MEF units conversion factors in the source; each channel keeps its own resolution in the .vhdr (lossless): 0.0122074 uV/code: 2 channels (RC_03, RC_04); 0.0305185 uV/code: 111 channels (RA_01, RA_10, RPO_12, RK_01, RK_02, RK_03, ...); 0.152593 uV/code: 15 channels (RB_04, RB_05, RB_06, RB_07, RB_08, RB_09, ...).
+
+## Excluded source records
+- MC_004_vjt9-vk46 (doi:10.34808/vjt9-vk46): the published ieeg.zip (25.8 GB, S3 ETag 466fb19ffc08bd2d511cff17553dc934-52) is truncated at the source. Its zip64 end-of-central-directory records point exactly 536870912 bytes (one 512 MiB upload part) beyond the end of the file; 70 of its 5436 members lie in the missing block and the archive cannot be opened as a whole. Two independent downloads were byte-identical and match the published ETag, so the damage is in the deposited file, not in our copy. The record (sub-004) is left out; it can be added if the depositors replace the file.

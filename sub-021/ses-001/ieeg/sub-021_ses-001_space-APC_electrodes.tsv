@@ -1,0 +1,145 @@
+name	x	y	z	size	material	manufacturer	group	type	anatomy_structure
+RA_01	123.91	142.19	93.66	2	Pt	PMT	RA	ring	amygdala
+RA_10	123.91	142.19	93.66	2	Pt	PMT	RA	ring	inferior temporal gyrus
+RPO_12	0.0	0.0	0.0	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RK_01	127.58	113.54	85.97	2	Pt	PMT	RK	ring	ant
+RK_02	130.07	112.93	88.3	2	Pt	PMT	RK	ring	va
+RK_03	132.57	112.32	90.63	2	Pt	PMT	RK	ring	voa/p
+RK_04	135.06	111.71	92.97	2	Pt	PMT	RK	ring	voa/p
+RK_05	137.56	111.1	95.3	2	Pt	PMT	RK	ring	vld
+RK_06	140.05	110.49	97.63	2	Pt	PMT	RK	ring	plic
+RK_07	149.03	108.04	105.39	2	Pt	PMT	RK	ring	posterior (parietal) operculum
+RK_08	151.25	107.3	107.82	2	Pt	PMT	RK	ring	posterior (parietal) operculum
+RK_09	153.47	106.56	110.25	2	Pt	PMT	RK	ring	posterior (parietal) operculum
+RA_11	142.74	145.47	129.02	2	Pt	PMT	RA	ring	inferior temporal gyrus
+RK_10	127.58	113.54	85.97	2	Pt	PMT	RK	ring	posterior (parietal) operculum
+RK_11	157.91	105.09	115.11	2	Pt	PMT	RK	ring	posterior (parietal) operculum
+RK_12	160.13	104.35	117.54	2	Pt	PMT	RK	ring	posterior (parietal) operculum
+RK_13	167.59	102.74	124.54	2	Pt	PMT	RK	ring	superior temporal gyrus
+RK_14	169.61	102.06	126.54	2	Pt	PMT	RK	ring	superior temporal gyrus
+RK_15	171.64	101.37	128.55	2	Pt	PMT	RK	ring	superior temporal gyrus
+RK_16	173.66	100.69	130.55	2	Pt	PMT	RK	ring	superior temporal gyrus
+RK_17	175.68	100.0	132.55	2	Pt	PMT	RK	ring	superior temporal gyrus
+RK_18	0.0	0.0	0.0	2	Pt	PMT	RK	ring	superior temporal gyrus
+RV_01	105.26	134.62	106.49	2	Pt	PMT	RV	ring	anterior insula
+RA_12	144.2	145.63	131.81	2	Pt	PMT	RA	ring	inferior temporal gyrus
+RV_02	107.15	131.42	106.63	2	Pt	PMT	RV	ring	anterior insula
+RV_03	109.05	128.22	106.78	2	Pt	PMT	RV	ring	anterior insula
+RV_04	110.94	125.02	106.92	2	Pt	PMT	RV	ring	anterior insula
+RV_05	112.83	121.82	107.07	2	Pt	PMT	RV	ring	anterior insula
+RV_06	114.73	118.62	107.21	2	Pt	PMT	RV	ring	anterior insula
+RV_07	122.3	105.82	107.79	2	Pt	PMT	RV	ring	mid insula
+RV_08	124.19	102.62	107.94	2	Pt	PMT	RV	ring	wm
+RV_09	126.08	99.42	108.08	2	Pt	PMT	RV	ring	wm
+RV_10	105.26	134.62	106.49	2	Pt	PMT	RV	ring	wm
+MicroRB_01	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+RA_13	145.65	145.78	134.59	2	Pt	PMT	RA	ring	inferior temporal gyrus
+MicroRB_02	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRB_03	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRB_04	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRB_05	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRB_06	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRB_07	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRB_08	0.0	0.0	0.0	2	Pt	PMT	MicroRB	ring	
+MicroRC_01	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+MicroRC_02	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+MicroRC_03	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+RA_14	0.0	0.0	0.0	2	Pt	PMT	RA	ring	inferior temporal gyrus
+MicroRC_04	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+MicroRC_05	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+MicroRC_06	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+MicroRC_07	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+MicroRC_08	0.0	0.0	0.0	2	Pt	PMT	MicroRC	ring	
+RA_15	0.0	0.0	0.0	2	Pt	PMT	RA	ring	inferior temporal gyrus
+RB_01	130.05	141.77	104.07	2	Pt	PMT	RB	ring	hippocampus
+RB_02	132.72	141.16	105.75	2	Pt	PMT	RB	ring	hippocampus
+RB_03	137.39	139.56	108.66	2	Pt	PMT	RB	ring	hippocampus
+RB_04	142.28	138.43	112.12	2	Pt	PMT	RB	ring	hippocampus
+RA_02	125.43	142.48	96.37	2	Pt	PMT	RA	ring	amygdala
+RB_05	146.84	136.65	114.75	2	Pt	PMT	RB	ring	wm
+RB_06	151.6	134.79	117.72	2	Pt	PMT	RB	ring	wm
+RB_07	156.56	132.86	120.85	2	Pt	PMT	RB	ring	wm
+RB_08	161.07	131.28	124.19	2	Pt	PMT	RB	ring	wm
+RB_09	165.33	129.85	127.52	2	Pt	PMT	RB	ring	middle temporal gyrus
+RBM_01	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_02	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_03	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_04	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_05	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RA_03	126.95	142.78	99.07	2	Pt	PMT	RA	ring	amygdala
+RBM_06	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_07	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_08	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RBM_09	0.0	0.0	0.0	2	Pt	PMT	RBM	ring	
+RC_01	151.24	132.86	105.76	2	Pt	PMT	RC	ring	hippocampus
+RC_02	149.69	133.72	108.15	2	Pt	PMT	RC	ring	hippocampus
+RC_03	146.92	134.47	112.67	2	Pt	PMT	RC	ring	wm
+RC_04	144.8	135.2	117.31	2	Pt	PMT	RC	ring	wm
+RC_05	142.18	135.32	121.77	2	Pt	PMT	RC	ring	middle temporal gyrus
+RC_06	139.44	135.57	126.41	2	Pt	PMT	RC	ring	middle temporal gyrus
+RA_04	128.47	143.07	101.78	2	Pt	PMT	RA	ring	hippocampus
+RC_07	136.73	135.94	130.95	2	Pt	PMT	RC	ring	middle temporal gyrus
+RC_08	133.99	136.19	135.58	2	Pt	PMT	RC	ring	middle temporal gyrus
+RC_09	0.0	0.0	0.0	2	Pt	PMT	RC	ring	middle temporal gyrus
+RCM_01	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_02	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_03	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_04	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_05	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_06	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_07	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RA_05	129.99	143.36	104.48	2	Pt	PMT	RA	ring	hippocampus
+RCM_08	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RCM_09	0.0	0.0	0.0	2	Pt	PMT	RCM	ring	
+RO_01	74.38	133.64	85.5	2	Pt	PMT	RO	ring	gyrus rectus
+RO_02	75.65	132.09	87.96	2	Pt	PMT	RO	ring	gyrus rectus
+RO_03	76.92	130.54	90.42	2	Pt	PMT	RO	ring	gyrus rectus
+RO_04	78.2	128.99	92.88	2	Pt	PMT	RO	ring	wm
+RO_05	79.47	127.44	95.34	2	Pt	PMT	RO	ring	wm
+RO_06	82.69	121.08	104.34	2	Pt	PMT	RO	ring	wm
+RO_07	83.84	119.35	106.77	2	Pt	PMT	RO	ring	wm
+RO_08	84.98	117.63	109.19	2	Pt	PMT	RO	ring	wm
+RA_06	133.35	143.99	111.08	2	Pt	PMT	RA	ring	collateral sulcus
+RO_09	86.13	115.9	111.62	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_10	74.38	133.64	85.5	2	Pt	PMT	RO	ring	wm
+RO_11	91.81	107.97	123.67	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_12	92.56	106.46	125.79	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_13	93.93	105.06	128.47	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_14	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_15	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RAO_01	108.82	110.07	111.57	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RAO_02	110.43	110.7	114.15	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RAO_03	112.04	111.32	116.72	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RA_07	134.84	144.27	113.87	2	Pt	PMT	RA	ring	wm
+RAO_04	113.66	111.95	119.3	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RAO_05	115.27	112.57	121.87	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RAO_06	116.88	113.2	124.45	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RAO_07	118.49	113.82	127.02	2	Pt	PMT	RAO	ring	anterior (frontal) operculum
+RAO_08	120.11	114.45	129.6	2	Pt	PMT	RAO	ring	inferior precentral gyrus
+RAO_09	121.72	115.07	132.17	2	Pt	PMT	RAO	ring	inferior precentral gyrus
+RAO_10	108.82	110.07	111.57	2	Pt	PMT	RAO	ring	inferior precentral gyrus
+RAO_11	0.0	0.0	0.0	2	Pt	PMT	RAO	ring	inferior precentral gyrus
+RAO_12	0.0	0.0	0.0	2	Pt	PMT	RAO	ring	inferior precentral gyrus
+RMO_01	128.9	108.25	112.2	2	Pt	PMT	RMO	ring	mid operculum
+RA_08	136.32	144.56	116.67	2	Pt	PMT	RA	ring	wm
+RMO_02	128.96	108.24	115.15	2	Pt	PMT	RMO	ring	mid operculum
+RMO_03	129.02	108.23	118.1	2	Pt	PMT	RMO	ring	mid operculum
+RMO_04	129.07	108.23	121.05	2	Pt	PMT	RMO	ring	mid operculum
+RMO_05	129.13	108.22	124.0	2	Pt	PMT	RMO	ring	mid operculum
+RMO_06	129.19	108.21	126.94	2	Pt	PMT	RMO	ring	wm
+RMO_07	129.25	108.21	129.89	2	Pt	PMT	RMO	ring	wm
+RMO_08	129.3	108.2	132.84	2	Pt	PMT	RMO	ring	wm
+RMO_09	129.36	108.19	135.79	2	Pt	PMT	RMO	ring	inferior postcentral gyrus
+RMO_10	128.9	108.25	112.2	2	Pt	PMT	RMO	ring	inferior postcentral gyrus
+RPO_01	156.83	112.27	115.14	2	Pt	PMT	RPO	ring	superior temporal gyrus
+RA_09	137.81	144.84	119.46	2	Pt	PMT	RA	ring	inferior temporal gyrus
+RPO_02	156.33	109.69	117.26	2	Pt	PMT	RPO	ring	superior temporal gyrus
+RPO_03	155.83	107.11	119.38	2	Pt	PMT	RPO	ring	superior temporal gyrus
+RPO_04	155.34	104.54	121.51	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_05	154.84	101.96	123.63	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_06	154.34	99.38	125.75	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_07	153.84	96.8	127.87	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_08	153.35	94.23	130.0	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_09	152.85	91.65	132.12	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_10	156.83	112.27	115.14	2	Pt	PMT	RPO	ring	posterior (parietal) operculum
+RPO_11	0.0	0.0	0.0	2	Pt	PMT	RPO	ring	posterior (parietal) operculum

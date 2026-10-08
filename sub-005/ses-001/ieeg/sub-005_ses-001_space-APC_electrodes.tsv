@@ -1,0 +1,129 @@
+name	x	y	z	size	material	manufacturer	group	type	anatomy_structure
+LA_01	-18.32	13.94	38.61	2	Pt	PMT	LA	ring	amygdala
+LA_10	-52.77	19.49	37.9	2	Pt	PMT	LA	ring	wm
+LZ_08	-25.1	3.54	91.93	2	Pt	PMT	LZ	ring	wm
+LZ_09	-28.29	3.42	93.45	2	Pt	PMT	LZ	ring	wm
+LZ_10	-31.49	3.31	94.96	2	Pt	PMT	LZ	ring	wm
+LZ_11	-34.69	3.2	96.47	2	Pt	PMT	LZ	ring	wm
+LZ_12	-37.89	3.09	97.98	2	Pt	PMT	LZ	ring	wm
+LZ_13	-41.09	2.98	99.49	2	Pt	PMT	LZ	ring	postcentral gyrus
+LZ_14	-44.29	2.86	101.01	2	Pt	PMT	LZ	ring	postcentral gyrus
+LZ_15	-47.49	2.75	102.52	2	Pt	PMT	LZ	ring	postcentral gyrus
+LZ_16	-50.69	2.64	104.03	2	Pt	PMT	LZ	ring	postcentral gyrus
+LK_01	-38.37	-14.8	69.58	2	Pt	PMT	LK	ring	wm
+LA_11	-56.6	20.1	37.82	2	Pt	PMT	LA	ring	middle temporalgyrus
+LK_02	-41.8	-15.03	70.16	2	Pt	PMT	LK	ring	posterior insula
+LK_03	-45.23	-15.25	70.74	2	Pt	PMT	LK	ring	posterior insula
+LK_04	-48.65	-15.48	71.31	2	Pt	PMT	LK	ring	wm
+LK_05	-52.08	-15.71	71.89	2	Pt	PMT	LK	ring	superior temporal gyrus
+LK_06	-55.51	-15.93	72.47	2	Pt	PMT	LK	ring	superior temporal gyrus
+LK_07	-58.94	-16.16	73.05	2	Pt	PMT	LK	ring	superior temporal gyrus
+LK_08	-62.36	-16.39	73.62	2	Pt	PMT	LK	ring	superior temporal gyrus
+LK_09	-65.79	-16.61	74.2	2	Pt	PMT	LK	ring	superior temporal gyrus
+LK_10	-69.22	-16.84	74.78	2	Pt	PMT	LK	ring	superior temporal gyrus
+LQ_01	0.28	-25.21	92.07	2	Pt	PMT	LQ	ring	precuneus
+LA_12	-60.42	20.72	37.74	2	Pt	PMT	LA	ring	middle temporalgyrus
+LQ_02	-2.92	-24.65	93.5	2	Pt	PMT	LQ	ring	precuneus
+LQ_03	-6.12	-24.08	94.94	2	Pt	PMT	LQ	ring	precuneus
+LQ_04	-9.32	-23.52	96.37	2	Pt	PMT	LQ	ring	precuneus
+LQ_05	-12.52	-22.95	97.8	2	Pt	PMT	LQ	ring	precuneus
+LQ_06	-15.72	-22.39	99.24	2	Pt	PMT	LQ	ring	wm
+LQ_07	-18.92	-21.82	100.67	2	Pt	PMT	LQ	ring	wm
+LQ_08	-22.12	-21.26	102.1	2	Pt	PMT	LQ	ring	supramarginal gyrus
+LQ_09	-25.32	-20.69	103.54	2	Pt	PMT	LQ	ring	supramarginal gyrus
+LQ_10	-28.52	-20.13	104.97	2	Pt	PMT	LQ	ring	supramarginal gyrus
+LA_13	-64.25	21.33	37.66	2	Pt	PMT	LA	ring	middle temporalgyrus
+LA_14	-68.08	21.95	37.58	2	Pt	PMT	LA	ring	middle temporalgyrus
+LB_01	-20.76	0.61	40.16	2	Pt	PMT	LB	ring	entorhinal cortex
+LB_02	-24.15	0.29	40.97	2	Pt	PMT	LB	ring	entorhinal cortex
+LB_03	-27.54	-0.03	41.79	2	Pt	PMT	LB	ring	hippocampus
+LB_04	-30.94	-0.35	42.6	2	Pt	PMT	LB	ring	hippocampus
+LB_05	-34.33	-0.67	43.41	2	Pt	PMT	LB	ring	hippocampus
+LA_02	-22.15	14.56	38.53	2	Pt	PMT	LA	ring	amygdala
+LB_06	-37.72	-0.99	44.22	2	Pt	PMT	LB	ring	hippocampus
+LB_07	-41.11	-1.31	45.04	2	Pt	PMT	LB	ring	wm
+LB_08	-44.5	-1.63	45.85	2	Pt	PMT	LB	ring	wm
+LB_09	-47.9	-1.94	46.66	2	Pt	PMT	LB	ring	middle temporalgyrus
+LB_10	-51.29	-2.26	47.47	2	Pt	PMT	LB	ring	middle temporalgyrus
+LB_11	-54.68	-2.58	48.29	2	Pt	PMT	LB	ring	middle temporalgyrus
+LB_12	-58.07	-2.9	49.1	2	Pt	PMT	LB	ring	middle temporalgyrus
+LB_13	-61.46	-3.22	49.91	2	Pt	PMT	LB	ring	middle temporalgyrus
+LB_14	-64.86	-3.54	50.72	2	Pt	PMT	LB	ring	middle temporalgyrus
+LB_15	-68.25	-3.86	51.54	2	Pt	PMT	LB	ring	middle temporalgyrus
+LA_03	-25.98	15.17	38.45	2	Pt	PMT	LA	ring	amygdala
+LB_16	-71.64	-4.18	52.35	2	Pt	PMT	LB	ring	middle temporalgyrus
+LC_01	-21.81	-15.99	60.66	2	Pt	PMT	LC	ring	hippocampus
+LC_02	-25.4	-16.6	60.33	2	Pt	PMT	LC	ring	hippocampus
+LC_03	-28.98	-17.22	60.01	2	Pt	PMT	LC	ring	hippocampus
+LC_04	-32.57	-17.83	59.68	2	Pt	PMT	LC	ring	hippocampus
+LC_05	-36.15	-18.45	59.35	2	Pt	PMT	LC	ring	hippocampus
+LC_06	-39.74	-19.06	59.03	2	Pt	PMT	LC	ring	hippocampus
+LC_07	-43.32	-19.68	58.7	2	Pt	PMT	LC	ring	wm
+LC_08	-46.91	-20.29	58.37	2	Pt	PMT	LC	ring	wm
+LC_09	-50.49	-20.91	58.04	2	Pt	PMT	LC	ring	wm
+LA_04	-29.8	15.79	38.37	2	Pt	PMT	LA	ring	amygdala
+LC_10	-54.08	-21.52	57.72	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_11	-57.66	-22.14	57.39	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_12	-61.25	-22.75	57.06	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_13	-64.83	-23.37	56.74	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_14	-68.42	-23.98	56.41	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_15	0.0	0.0	0.0	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_16	0.0	0.0	0.0	2	Pt	PMT	LC	ring	middle temporal gyrus
+LO_01	-11.64	56.42	25.46	2	Pt	PMT	LO	ring	gyrus rectus
+LO_02	-14.94	57.08	26.59	2	Pt	PMT	LO	ring	gyrus rectus
+LO_03	-18.24	57.73	27.71	2	Pt	PMT	LO	ring	gyrus rectus
+LA_05	-33.63	16.4	38.29	2	Pt	PMT	LA	ring	amygdala
+LO_04	-21.54	58.39	28.84	2	Pt	PMT	LO	ring	medial orbital gyrus
+LO_05	-24.84	59.05	29.97	2	Pt	PMT	LO	ring	medial orbital gyrus
+LO_06	-28.15	59.7	31.09	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LO_07	-31.45	60.36	32.22	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LO_08	-34.75	61.02	33.35	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LO_09	-38.05	61.68	34.48	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LO_10	-41.35	62.33	35.6	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LO_11	-44.65	62.99	36.73	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_12	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_13	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LA_06	-37.46	17.02	38.21	2	Pt	PMT	LA	ring	amygdala
+LO_14	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_15	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_16	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LX_01	-3.87	54.15	43.14	2	Pt	PMT	LX	ring	anterior cingulate
+LX_02	-7.3	54.37	44.22	2	Pt	PMT	LX	ring	anterior cingulate
+LX_03	-10.73	54.58	45.31	2	Pt	PMT	LX	ring	anterior cingulate
+LX_04	-14.16	54.8	46.39	2	Pt	PMT	LX	ring	anterior cingulate
+LX_05	-17.59	55.01	47.48	2	Pt	PMT	LX	ring	wm
+LX_06	-21.02	55.23	48.56	2	Pt	PMT	LX	ring	wm
+LX_07	-24.45	55.44	49.65	2	Pt	PMT	LX	ring	wm
+LA_07	-41.29	17.64	38.13	2	Pt	PMT	LA	ring	wm
+LX_08	-27.88	55.66	50.73	2	Pt	PMT	LX	ring	wm
+LX_09	-31.31	55.87	51.82	2	Pt	PMT	LX	ring	wm
+LX_10	-34.74	56.09	52.9	2	Pt	PMT	LX	ring	wm
+LX_11	-38.17	56.3	53.99	2	Pt	PMT	LX	ring	inferior frontal gyrus
+LX_12	-41.6	56.52	55.07	2	Pt	PMT	LX	ring	inferior frontal gyrus
+LX_13	-45.03	56.73	56.16	2	Pt	PMT	LX	ring	inferior frontal gyrus
+LX_14	-48.46	56.95	57.24	2	Pt	PMT	LX	ring	inferior frontal gyrus
+LY_01	-0.22	25.63	76.52	2	Pt	PMT	LY	ring	mid cingulate
+LY_02	-3.46	25.97	77.88	2	Pt	PMT	LY	ring	mid cingulate
+LY_03	-6.7	26.31	79.23	2	Pt	PMT	LY	ring	wm
+LA_08	-45.11	18.25	38.06	2	Pt	PMT	LA	ring	wm
+LY_04	-9.94	26.65	80.59	2	Pt	PMT	LY	ring	wm
+LY_05	-13.18	27.0	81.95	2	Pt	PMT	LY	ring	wm
+LY_06	-16.42	27.34	83.31	2	Pt	PMT	LY	ring	wm
+LY_07	-19.66	27.68	84.66	2	Pt	PMT	LY	ring	wm
+LY_08	-22.9	28.02	86.02	2	Pt	PMT	LY	ring	wm
+LY_09	-26.13	28.36	87.38	2	Pt	PMT	LY	ring	wm
+LY_10	-29.37	28.7	88.74	2	Pt	PMT	LY	ring	wm
+LY_11	-32.61	29.04	90.09	2	Pt	PMT	LY	ring	middle frontal gyrus
+LY_12	-35.85	29.38	91.45	2	Pt	PMT	LY	ring	middle frontal gyrus
+LY_13	-39.09	29.73	92.81	2	Pt	PMT	LY	ring	middle frontal gyrus
+LA_09	-48.94	18.87	37.98	2	Pt	PMT	LA	ring	wm
+LY_14	-42.33	30.07	94.17	2	Pt	PMT	LY	ring	middle frontal gyrus
+LY_15	-45.57	30.41	95.52	2	Pt	PMT	LY	ring	middle frontal gyrus
+LY_16	-48.81	30.75	96.88	2	Pt	PMT	LY	ring	middle frontal gyrus
+LZ_01	-2.7	4.32	81.35	2	Pt	PMT	LZ	ring	post cingulate
+LZ_02	-5.9	4.21	82.86	2	Pt	PMT	LZ	ring	post cingulate
+LZ_03	-9.1	4.1	84.37	2	Pt	PMT	LZ	ring	wm
+LZ_04	-12.3	3.98	85.89	2	Pt	PMT	LZ	ring	wm
+LZ_05	-15.5	3.87	87.4	2	Pt	PMT	LZ	ring	wm
+LZ_06	-18.7	3.76	88.91	2	Pt	PMT	LZ	ring	wm
+LZ_07	-21.9	3.65	90.42	2	Pt	PMT	LZ	ring	wm

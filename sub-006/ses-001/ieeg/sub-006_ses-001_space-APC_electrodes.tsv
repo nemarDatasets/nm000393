@@ -1,0 +1,129 @@
+name	x	y	z	size	material	manufacturer	group	type	anatomy_structure
+LX_01	-1.19	50.39	65.35	2	Pt	PMT	LX	ring	wm
+LX_10	-6.44	67.24	83.47	2	Pt	PMT	LX	ring	superior frontal gyrus
+LE_06	-33.2	32.53	79.29	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_07	-36.3	33.16	80.71	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_08	-39.4	33.8	82.14	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_09	-42.5	34.43	83.56	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_10	-45.6	35.06	84.99	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+RX_01	15.19	51.23	67.39	2	Pt	PMT	RX	ring	anterior cingulate
+RX_02	16.3745	53.5373	69.3509	2	Pt	PMT	RX	ring	anterior cingulate
+RX_03	17.5591	55.8445	71.3118	2	Pt	PMT	RX	ring	anterior cingulate
+RX_04	18.7436	58.1518	73.2727	2	Pt	PMT	RX	ring	anterior cingulate
+RX_05	19.9282	60.4591	75.2336	2	Pt	PMT	RX	ring	anterior cingulate
+LN_01	-1.79	55.99	51.03	2	Pt	PMT	LN	ring	anterior cingulate
+RX_06	21.1127	62.7664	77.1945	2	Pt	PMT	RX	ring	superior frontal gyrus
+RX_07	22.2973	65.0736	79.1555	2	Pt	PMT	RX	ring	superior frontal gyrus
+RX_08	23.4818	67.3809	81.1164	2	Pt	PMT	RX	ring	superior frontal gyrus
+RX_09	24.6664	69.6882	83.0773	2	Pt	PMT	RX	ring	superior frontal gyrus
+RX_10	25.8509	71.9955	85.0382	2	Pt	PMT	RX	ring	superior frontal gyrus
+RX_11	27.0355	74.3027	86.9991	2	Pt	PMT	RX	ring	superior frontal gyrus
+RX_12	28.22	76.61	88.96	2	Pt	PMT	RX	ring	superior frontal gyrus
+RY_01	16.87	33.74	76.45	2	Pt	PMT	RY	ring	wm
+RY_02	18.44	35.91	78.74	2	Pt	PMT	RY	ring	mid cingulate
+RY_03	20.0	38.09	81.03	2	Pt	PMT	RY	ring	mid cingulate
+LN_02	-3.92	57.9	53.08	2	Pt	PMT	LN	ring	wm
+RY_04	21.57	40.26	83.32	2	Pt	PMT	RY	ring	wm
+RY_05	23.14	42.43	85.61	2	Pt	PMT	RY	ring	wm
+RY_06	24.71	44.6	87.9	2	Pt	PMT	RY	ring	wm
+RY_07	26.27	46.78	90.19	2	Pt	PMT	RY	ring	superior frontal gyrus
+RY_08	27.84	48.95	92.48	2	Pt	PMT	RY	ring	superior frontal gyrus
+RY_09	29.41	51.12	94.77	2	Pt	PMT	RY	ring	superior frontal gyrus
+RY_10	30.98	53.29	97.06	2	Pt	PMT	RY	ring	superior frontal gyrus
+RY_11	32.54	55.47	99.35	2	Pt	PMT	RY	ring	superior frontal gyrus
+RY_12	34.11	57.64	101.64	2	Pt	PMT	RY	ring	superior frontal gyrus
+LN_03	-6.05	59.81	55.14	2	Pt	PMT	LN	ring	wm
+LN_04	-8.18	61.72	57.19	2	Pt	PMT	LN	ring	wm
+LN_05	-10.31	63.63	59.24	2	Pt	PMT	LN	ring	wm
+LN_06	-12.44	65.54	61.29	2	Pt	PMT	LN	ring	anterior encphalomalacia
+LN_07	-14.56	67.46	63.35	2	Pt	PMT	LN	ring	anterior encphalomalacia
+LN_08	-16.69	69.37	65.4	2	Pt	PMT	LN	ring	middle frontal gyrus
+LN_09	-18.82	71.28	67.45	2	Pt	PMT	LN	ring	middle frontal gyrus
+LX_02	-1.77	52.26	67.36	2	Pt	PMT	LX	ring	anterior cingulate
+LN_10	-20.95	73.19	69.5	2	Pt	PMT	LN	ring	middle frontal gyrus
+LN_11	-23.08	75.1	71.56	2	Pt	PMT	LN	ring	middle frontal gyrus
+LN_12	-25.21	77.01	73.61	2	Pt	PMT	LN	ring	middle frontal gyrus
+LO_01	2.89	54.52	31.94	2	Pt	PMT	LO	ring	gyrus rectus
+LO_02	-0.66	55.31	32.56	2	Pt	PMT	LO	ring	gyrus rectus
+LO_03	-4.22	56.1	33.18	2	Pt	PMT	LO	ring	gyrus rectus
+LO_04	-7.77	56.89	33.8	2	Pt	PMT	LO	ring	medial orbital gyrus
+LO_05	-11.33	57.68	34.43	2	Pt	PMT	LO	ring	medial orbital gyrus
+LO_06	-14.88	58.47	35.05	2	Pt	PMT	LO	ring	medial orbital gyrus
+LO_07	-18.43	59.26	35.67	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LX_03	-2.36	54.14	69.38	2	Pt	PMT	LX	ring	anterior cingulate
+LO_08	-21.99	60.06	36.29	2	Pt	PMT	LO	ring	posterior orbital gyrus
+LO_09	-25.54	60.85	36.91	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_10	-29.09	61.64	37.53	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_11	-32.65	62.43	38.16	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_12	-36.2	63.22	38.78	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_13	-39.76	64.01	39.4	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_14	-43.31	64.8	40.02	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LY_01	5.98	43.65	72.1	2	Pt	PMT	LY	ring	mid cingulate
+LY_02	4.36	45.39	74.67	2	Pt	PMT	LY	ring	mid cingulate
+LY_03	2.73	47.13	77.24	2	Pt	PMT	LY	ring	mid cingulate
+LX_04	-2.94	56.01	71.39	2	Pt	PMT	LX	ring	anterior cingulate
+LY_04	1.11	48.88	79.82	2	Pt	PMT	LY	ring	mid cingulate
+LY_05	-0.51	50.62	82.39	2	Pt	PMT	LY	ring	mid cingulate
+LY_06	-2.14	52.36	84.96	2	Pt	PMT	LY	ring	superior frontal gyrus
+LY_07	-3.76	54.1	87.53	2	Pt	PMT	LY	ring	superior frontal gyrus
+LY_08	-5.38	55.85	90.11	2	Pt	PMT	LY	ring	superior frontal gyrus
+LY_09	-7.01	57.59	92.68	2	Pt	PMT	LY	ring	superior frontal gyrus
+LY_10	-8.63	59.33	95.25	2	Pt	PMT	LY	ring	superior frontal gyrus
+LZ_01	2.76	24.12	88.57	2	Pt	PMT	LZ	ring	posterior cingulate
+LZ_02	-0.56	23.46	89.5	2	Pt	PMT	LZ	ring	posterior cingulate
+LZ_03	-3.89	22.8	90.44	2	Pt	PMT	LZ	ring	wm
+LX_05	-3.52	57.88	73.4	2	Pt	PMT	LX	ring	superior frontal gyrus (mesial)
+LZ_04	-7.21	22.14	91.37	2	Pt	PMT	LZ	ring	wm
+LZ_05	-10.54	21.48	92.3	2	Pt	PMT	LZ	ring	wm
+LZ_06	-13.86	20.82	93.24	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_07	-17.19	20.16	94.17	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_08	-20.51	19.5	95.1	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_09	-23.84	18.84	96.03	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_10	-27.16	18.18	96.97	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_11	-30.49	17.52	97.9	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_12	-33.81	16.86	98.83	2	Pt	PMT	LZ	ring	precentral gyrus
+LZ_13	-37.14	16.2	99.77	2	Pt	PMT	LZ	ring	precentral gyrus
+LX_06	-4.11	59.75	75.42	2	Pt	PMT	LX	ring	superior frontal gyrus (mesial)
+LZ_14	-40.46	15.54	100.7	2	Pt	PMT	LZ	ring	precentral gyrus
+LAI_01	-2.01	38.79	27.76	2	Pt	PMT	LAI	ring	gyrus rectus
+LAI_02	-4.31	40.99	30.19	2	Pt	PMT	LAI	ring	gyrus rectus
+LAI_03	-6.6	43.2	32.63	2	Pt	PMT	LAI	ring	medial orbital gyrus
+LAI_04	-8.9	45.41	35.06	2	Pt	PMT	LAI	ring	medial orbital gyrus
+LAI_05	-11.2	47.61	37.49	2	Pt	PMT	LAI	ring	medial orbital gyrus
+LAI_06	-13.49	49.81	39.92	2	Pt	PMT	LAI	ring	wm
+LAI_07	-15.79	52.02	42.36	2	Pt	PMT	LAI	ring	wm
+LAI_08	-18.09	54.22	44.79	2	Pt	PMT	LAI	ring	wm
+LAI_09	-20.38	56.43	47.22	2	Pt	PMT	LAI	ring	inferior frontal gyrus
+LX_07	-4.69	61.63	77.43	2	Pt	PMT	LX	ring	superior frontal gyrus (mesial)
+LAI_10	-22.68	58.63	49.66	2	Pt	PMT	LAI	ring	wm
+LAI_11	-24.97	60.84	52.09	2	Pt	PMT	LAI	ring	inferior frontal gyrus / anterior encephalomalacia
+LAI_12	-27.27	63.04	54.52	2	Pt	PMT	LAI	ring	inferior frontal gyrus / anterior encephalomalacia
+LAI_13	-29.57	65.25	56.95	2	Pt	PMT	LAI	ring	inferior frontal gyrus / anterior encephalomalacia
+LAI_14	-31.86	67.45	59.39	2	Pt	PMT	LAI	ring	inferior frontal gyrus / anterior encephalomalacia
+LAI_15	-34.16	69.66	61.82	2	Pt	PMT	LAI	ring	inferior frontal gyrus / anterior encephalomalacia
+LAI_16	0.0	0.0	0.0	2	Pt	PMT	LAI	ring	inferior frontal gyrus / anterior encephalomalacia
+LV_01	-16.72	45.32	48.36	2	Pt	PMT	LV	ring	anterior insula
+LV_02	-20.14	45.9	47.93	2	Pt	PMT	LV	ring	anterior insula
+LV_03	-23.56	46.48	47.49	2	Pt	PMT	LV	ring	anterior insula
+LX_08	-5.28	63.5	79.45	2	Pt	PMT	LX	ring	superior frontal gyrus
+LV_04	-26.98	47.06	47.06	2	Pt	PMT	LV	ring	wm
+LV_05	-30.41	47.63	46.63	2	Pt	PMT	LV	ring	inferior frontal gyrus
+LV_06	-33.83	48.21	46.2	2	Pt	PMT	LV	ring	inferior frontal gyrus
+LV_07	-37.25	48.79	45.76	2	Pt	PMT	LV	ring	inferior frontal gyrus
+LV_08	-40.67	49.37	45.33	2	Pt	PMT	LV	ring	inferior frontal gyrus
+LP_01	-20.15	10.08	75.84	2	Pt	PMT	LP	ring	posterior insula
+LP_02	-23.69	9.38	75.89	2	Pt	PMT	LP	ring	posterior insula
+LP_03	-27.23	8.67	75.94	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LP_04	-30.76	7.97	75.99	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LP_05	-34.3	7.27	76.04	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LX_09	-5.86	65.37	81.46	2	Pt	PMT	LX	ring	superior frontal gyrus
+LP_06	-37.84	6.56	76.1	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LP_07	-41.38	5.86	76.15	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LP_08	-44.91	5.16	76.2	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LP_09	-48.45	4.45	76.25	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LP_10	-51.99	3.75	76.3	2	Pt	PMT	LP	ring	parietal operculum (postcentral) 
+LE_01	-17.69	29.37	72.16	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_02	-20.79	30.0	73.59	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_03	-23.89	30.63	75.01	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_04	-26.99	31.27	76.44	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia
+LE_05	-30.09	31.9	77.86	2	Pt	PMT	LE	ring	inferior mid border of encephalomalacia

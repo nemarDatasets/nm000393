@@ -1,0 +1,35 @@
+{
+  "participant_id": {
+    "Description": "Subject label as in the source records (sub-NNN)"
+  },
+  "age": {
+    "Description": "Not released by the source",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Not released by the source",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "source_record": {
+    "Description": "mostwiedzy.pl Open Research Data record id(s) (MC_00xx) holding this subject"
+  },
+  "source_doi": {
+    "Description": "DOI(s) of the source record(s)"
+  },
+  "institution": {
+    "Description": "InstitutionName from the source ieeg.json sidecars"
+  },
+  "vision_aids": {
+    "Description": "Vision aids (Cimbalnik et al. 2022, Table 1; Mayo patients sub-003..sub-012 only)"
+  },
+  "interpupillary_distance": {
+    "Description": "Interpupillary distance (Cimbalnik et al. 2022, Table 1)",
+    "Units": "mm"
+  },
+  "psychiatric_comorbidity": {
+    "Description": "Psychiatry column of Cimbalnik et al. 2022, Table 1"
+  }
+}

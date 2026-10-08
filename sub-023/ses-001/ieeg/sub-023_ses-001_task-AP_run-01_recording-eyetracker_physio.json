@@ -1,0 +1,46 @@
+{
+  "SamplingFrequency": 150.0,
+  "StartTime": 0.0,
+  "Columns": [
+    "LEFT_PUPIL_SIZE",
+    "LEFT_X_COORD",
+    "LEFT_Y_COORD",
+    "RIGHT_PUPIL_SIZE",
+    "RIGHT_X_COORD",
+    "RIGHT_Y_COORD",
+    "SCREEN_X",
+    "SCREEN_Y"
+  ],
+  "LEFT_PUPIL_SIZE": {
+    "Units": "px2",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "LEFT_X_COORD": {
+    "Units": "px",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "LEFT_Y_COORD": {
+    "Units": "px",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "RIGHT_PUPIL_SIZE": {
+    "Units": "px2",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "RIGHT_X_COORD": {
+    "Units": "px",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "RIGHT_Y_COORD": {
+    "Units": "px",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "SCREEN_X": {
+    "Units": "px",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  },
+  "SCREEN_Y": {
+    "Units": "px",
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+  }
+}

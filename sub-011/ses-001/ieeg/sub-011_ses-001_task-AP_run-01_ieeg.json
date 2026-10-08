@@ -1,0 +1,32 @@
+{
+  "TaskName": "AP",
+  "InstitutionName": "Mayo Clinic",
+  "Manufacturer": "Neuralynx",
+  "ManufacturersModelName": "DigitalLynxSX",
+  "TaskDescription": "Gaze-tracking task for pro- and anti-saccade movements with pupil dilation",
+  "Instructions": "Subjects are asked to follow a presented dot moving horizontally to either side of the screen (pro-saccade), or gaze to the opposite side (anti-saccade) according to color of the initial dot presentation",
+  "iEEGReference": "scalp cpz",
+  "SamplingFrequency": 32000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "DCOffsetCorrection": "n/a",
+  "HardwareFilters": {
+    "Highpass filter": {
+      "Cutoff (Hz)": 0.1
+    }
+  },
+  "ElectrodeManufacturer": "PMT",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 8,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 677.27753125,
+  "RecordingType": "continuous",
+  "iEEGGround": "scalp fcz",
+  "iEEGPlacementScheme": "n/a",
+  "ElectricalStimulation": false
+}

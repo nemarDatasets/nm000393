@@ -1,0 +1,130 @@
+{
+  "Name": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Kucewicz lab, mostwiedzy.pl MC_00xx collection)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jan Cimbalnik",
+    "Jaromir Dolezal",
+    "Cagdas Topcu",
+    "Michal Lech",
+    "Victoria S. Marks",
+    "Boney Joseph",
+    "Martin Dobias",
+    "Jamie Van Gompel",
+    "Gregory Worrell",
+    "Michal T. Kucewicz"
+  ],
+  "HowToAcknowledge": "Cite Cimbalnik J, Dolezal J, Topcu C, Lech M, Marks VS, Joseph B, Dobias M, Van Gompel J, Worrell G, Kucewicz M (2022). Intracranial electrophysiological recordings from the human brain during memory tasks with pupillometry. Sci Data 9:6. https://doi.org/10.1038/s41597-021-01099-z ; and the mostwiedzy.pl record DOI(s) of the subjects used (participants.tsv source_doi).",
+  "Funding": [
+    "Neurophysiological mapping and stimulation of the human brain for memory enhancement (funding listed on the mostwiedzy.pl records)"
+  ],
+  "EthicsApprovals": [
+    "IRB 10390.007 (Mayo Clinic), KB 564/2019 (Medical University of Wroclaw)",
+    "Data were collected from patients at Mayo Clinic in accordance with the research protocol approved by the local IRB (15-006530). Informed consent was obtained from each participant and all procedures were performed in accordance with the relevant guidelines and regulations approved by the Mayo Clinic IRB."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-021-01099-z",
+    "https://gitlab.com/brainandmindlab/memory_encoding",
+    "https://doi.org/10.34808/5jn0-ay82",
+    "https://doi.org/10.34808/gt4x-vp55",
+    "https://doi.org/10.34808/927n-k894",
+    "https://doi.org/10.34808/9f64-hj06",
+    "https://doi.org/10.34808/swvv-xy65",
+    "https://doi.org/10.34808/vwen-sc09",
+    "https://doi.org/10.34808/dcb2-f051",
+    "https://doi.org/10.34808/3dbw-w139",
+    "https://doi.org/10.34808/hf2p-8j17",
+    "https://doi.org/10.34808/1f05-ec69",
+    "https://doi.org/10.34808/vebc-sp72",
+    "https://doi.org/10.34808/jqdt-6g23",
+    "https://doi.org/10.34808/dy4m-1k48",
+    "https://doi.org/10.34808/yc7d-bc55",
+    "https://doi.org/10.34808/dbza-ff02",
+    "https://doi.org/10.34808/tnh7-qp05"
+  ],
+  "Keywords": [
+    "intracranial EEG",
+    "stereo-EEG",
+    "memory",
+    "free recall",
+    "paired associates",
+    "smooth pursuit",
+    "anti-saccade",
+    "pupillometry",
+    "eye tracking",
+    "epilepsy"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.34808/5jn0-ay82",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,426101732432113-0"
+    },
+    {
+      "DOI": "doi:10.34808/gt4x-vp55",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,426102154454773-0"
+    },
+    {
+      "DOI": "doi:10.34808/927n-k894",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,426124049449199-0"
+    },
+    {
+      "DOI": "doi:10.34808/9f64-hj06",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,429101716416957-0"
+    },
+    {
+      "DOI": "doi:10.34808/swvv-xy65",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,42910575945948-0"
+    },
+    {
+      "DOI": "doi:10.34808/vwen-sc09",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,42911210949150-0"
+    },
+    {
+      "DOI": "doi:10.34808/dcb2-f051",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,429121428428661-0"
+    },
+    {
+      "DOI": "doi:10.34808/3dbw-w139",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,42912180141501-0"
+    },
+    {
+      "DOI": "doi:10.34808/hf2p-8j17",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,429121833433500-0"
+    },
+    {
+      "DOI": "doi:10.34808/1f05-ec69",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,4291219014169-0"
+    },
+    {
+      "DOI": "doi:10.34808/vebc-sp72",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,71610380878116-0"
+    },
+    {
+      "DOI": "doi:10.34808/jqdt-6g23",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,716104745745586-0"
+    },
+    {
+      "DOI": "doi:10.34808/dy4m-1k48",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,71610480373228-0"
+    },
+    {
+      "DOI": "doi:10.34808/yc7d-bc55",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,716104830730492-0"
+    },
+    {
+      "DOI": "doi:10.34808/dbza-ff02",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,71610485875890-0"
+    },
+    {
+      "DOI": "doi:10.34808/tnh7-qp05",
+      "URL": "https://mostwiedzy.pl/en/open-research-data/invasive-electrophysiological-patient-recordings-from-the-human-brain-during-memory-tasks-with-pupil,716104919719757-0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR iEEG curation campaign: harness/b2osf_ieeg073_convert.py + b2osf_ieeg073_finalize.py",
+      "Description": "MEF3 sessions decoded with pymef (password published by the data authors) and written as BrainVision integer codes x MEF ufact (lossless); 150 Hz eye-tracker channels as physio TSV; source sidecars kept."
+    }
+  ]
+}

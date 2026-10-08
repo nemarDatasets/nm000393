@@ -1,0 +1,17 @@
+participant_id	age	sex	source_record	source_doi	institution	vision_aids	interpupillary_distance	psychiatric_comorbidity
+sub-002	n/a	n/a	MC_002	10.34808/5jn0-ay82	Mayo Clinic	n/a	n/a	n/a
+sub-003	n/a	n/a	MC_003	10.34808/gt4x-vp55	Mayo Clinic	No	75	depression, ADHD
+sub-005	n/a	n/a	MC_005	10.34808/927n-k894	Mayo Clinic	No	65	No
+sub-006	n/a	n/a	MC_006	10.34808/9f64-hj06	Mayo Clinic	No	64	No
+sub-007	n/a	n/a	MC_007	10.34808/swvv-xy65	Mayo Clinic	No	68	No
+sub-008	n/a	n/a	MC_008	10.34808/vwen-sc09	Mayo Clinic	No	65	No
+sub-009	n/a	n/a	MC_009	10.34808/dcb2-f051	Mayo Clinic	No	61	No
+sub-010	n/a	n/a	MC_0010	10.34808/3dbw-w139	Mayo Clinic	Glasses	60	No
+sub-011	n/a	n/a	MC_0011	10.34808/hf2p-8j17	Mayo Clinic	Glasses	65	depression
+sub-012	n/a	n/a	MC_0012	10.34808/1f05-ec69	Mayo Clinic	Contact lenses	58	No
+sub-017	n/a	n/a	MC_0017	10.34808/vebc-sp72	Mayo Clinic	n/a	n/a	n/a
+sub-019	n/a	n/a	MC_0019	10.34808/jqdt-6g23	Mayo Clinic	n/a	n/a	n/a
+sub-020	n/a	n/a	MC_0020	10.34808/dy4m-1k48	Mayo Clinic	n/a	n/a	n/a
+sub-021	n/a	n/a	MC_0021	10.34808/yc7d-bc55	Mayo Clinic	n/a	n/a	n/a
+sub-023	n/a	n/a	MC_0023	10.34808/dbza-ff02	Mayo Clinic	n/a	n/a	n/a
+sub-024	n/a	n/a	MC_0024	10.34808/tnh7-qp05	Mayo Clinic	n/a	n/a	n/a
