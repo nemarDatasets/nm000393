@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cimbalnik-2022-intracranial-10.1038/s41597-021-01099-z",
+  "description": "This dataset contains stereo-EEG (intracranial EEG) recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic and Wroclaw Medical University. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks while gaze and pupil size were tracked at the same time. It consolidates 16 patient records from the mostwiedzy.pl collection into one BIDS dataset with 16 subjects and 100 runs, with iEEG at 32 kHz, task event markers and 150 Hz eye-tracking physiology.",
+  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from AdTech and PMT depth electrodes (5-10 mm spacing). Task events were TTL-annotated. Gaze and pupil size were recorded at up to 150 Hz with an i4tracking eye tracker (Medicton) on a 24-inch screen (1680x1050 px) at about 60 cm viewing distance. Source MEF3 sessions were converted losslessly to BrainVision format, and the eye-tracker channels were written as physio TSV files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jan Cimbalnik": {
       "orcid": "0000-0001-6670-6717"
@@ -25,6 +30,31 @@
     },
     "Michal T. Kucewicz": {}
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "memory"
+    },
+    {
+      "term": "pupillometry"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "free recall"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.34808/5jn0-ay82",
@@ -132,14 +162,11 @@
       "funder_name": "Neurophysiological mapping and stimulation of the human brain for memory enhancement (funding listed on the mostwiedzy.pl records)"
     }
   ],
-  "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Kucewicz lab, mostwiedzy.pl MC_00xx collection)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "1.01 TB (290 files)"
   ],
@@ -150,37 +177,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic and Wroclaw Medical University, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset aggregates 16 subjects and 100 runs from the mostwiedzy.pl collection of per-patient records, with 32 kHz iEEG, TTL-annotated task events and 150 Hz gaze and pupil data.",
-  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch screen (1680x1050 px) at about 60 cm viewing distance. Source MEF3 sessions were losslessly converted to BrainVision format, and eye-tracker channels were saved as physio TSV files.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "memory"
-    },
-    {
-      "term": "pupillometry"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "free recall"
-    },
-    {
-      "term": "saccades"
-    }
-  ],
-  "source_hash": "afb39b49bfcd18846333652882652c5309b0c05ee34690ee5cb7f934768028b3"
+  "source_hash": "0443d530438c0f956848a154b08015f03eec716525e41b06abebe9a1b8f49188"
 }
