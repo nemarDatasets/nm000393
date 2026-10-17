@@ -1,129 +1,129 @@
-name	type	units	low_cutoff	high_cutoff	reference	sampling_frequency
-RB_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_15	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_16	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_15	SEEG	uV	0.1	200.0	intracranial	32000.0
-LA_16	SEEG	uV	0.1	200.0	intracranial	32000.0
-LB_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-LB_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-LB_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-LB_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-LB_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-LB_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RC_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_15	SEEG	uV	0.1	200.0	intracranial	32000.0
-RX_16	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_15	SEEG	uV	0.1	200.0	intracranial	32000.0
-RY_16	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_15	SEEG	uV	0.1	200.0	intracranial	32000.0
-RZ_16	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_10	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_11	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_12	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_13	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_14	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_15	SEEG	uV	0.1	200.0	intracranial	32000.0
-RB_09	SEEG	uV	0.1	200.0	intracranial	32000.0
-RV_16	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_01	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_02	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_03	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_04	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_05	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_06	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_07	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_08	SEEG	uV	0.1	200.0	intracranial	32000.0
-RO_09	SEEG	uV	0.1	200.0	intracranial	32000.0
+name	type	units	low_cutoff	high_cutoff	reference	sampling_frequency	status	status_description
+RB_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_13	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_14	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_15	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_16	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_13	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_14	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_15	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LA_16	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LB_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LB_02	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+LB_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LB_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LB_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+LB_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RC_12	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RC_13	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RC_14	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RX_01	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RX_02	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RX_03	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RB_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_04	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RX_05	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RX_06	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RX_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_13	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_14	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_15	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RX_16	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_13	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_14	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_15	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RY_16	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 65% of sampled data (pf1017 scan, 17 Oct 2026)
+RZ_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_13	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_14	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_15	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RZ_16	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_04	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_10	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_11	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_12	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_13	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_14	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_15	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RB_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RV_16	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_01	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_02	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_03	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_04	SEEG	uV	0.1	200.0	intracranial	32000.0	bad	saturated at the amplifier limit (+-1000 µV) in 67% of sampled data (pf1017 scan, 17 Oct 2026)
+RO_05	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_06	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_07	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_08	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a
+RO_09	SEEG	uV	0.1	200.0	intracranial	32000.0	good	n/a

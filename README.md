@@ -49,3 +49,97 @@ viewing distance about 60 cm. Data were de-identified by the authors during conv
 
 ## Excluded source records
 - MC_004_vjt9-vk46 (doi:10.34808/vjt9-vk46): the published ieeg.zip (25.8 GB, S3 ETag 466fb19ffc08bd2d511cff17553dc934-52) is truncated at the source. Its zip64 end-of-central-directory records point exactly 536870912 bytes (one 512 MiB upload part) beyond the end of the file; 70 of its 5436 members lie in the missing block and the archive cannot be opened as a whole. Two independent downloads were byte-identical and match the published ETag, so the damage is in the deposited file, not in our copy. The record (sub-004) is left out; it can be added if the depositors replace the file.
+
+## Saturated channels and events after the end (fixed 17 Oct 2026)
+
+Channels that sit on the 16-bit limit of the Neuralynx export (±1000 µV) for more than 20 % of the data (40 windows of 5 s per run) are now `status=bad` in channels.tsv, with the measured fraction in `status_description`. Values are unchanged.
+
+- `sub-003_ses-001_task-AP_run-01_ieeg.vhdr`: 64 channels
+- `sub-003_ses-001_task-FR_run-01_ieeg.vhdr`: 1 channels
+- `sub-003_ses-001_task-FR_run-02_ieeg.vhdr`: 64 channels
+- `sub-003_ses-001_task-SP_run-01_ieeg.vhdr`: 64 channels
+- `sub-005_ses-001_task-AP_run-01_ieeg.vhdr`: 1 channels
+- `sub-005_ses-001_task-AP_run-02_ieeg.vhdr`: 5 channels
+- `sub-005_ses-001_task-AP_run-03_ieeg.vhdr`: 4 channels
+- `sub-005_ses-001_task-AP_run-04_ieeg.vhdr`: 3 channels
+- `sub-005_ses-001_task-FR_run-01_ieeg.vhdr`: 1 channels
+- `sub-005_ses-001_task-FR_run-02_ieeg.vhdr`: 5 channels
+- `sub-005_ses-001_task-FR_run-03_ieeg.vhdr`: 6 channels
+- `sub-005_ses-001_task-FR_run-04_ieeg.vhdr`: 3 channels
+- `sub-005_ses-001_task-PAL_run-01_ieeg.vhdr`: 1 channels
+- `sub-005_ses-001_task-PAL_run-02_ieeg.vhdr`: 5 channels
+- `sub-005_ses-001_task-PAL_run-03_ieeg.vhdr`: 4 channels
+- `sub-005_ses-001_task-PAL_run-04_ieeg.vhdr`: 3 channels
+- `sub-005_ses-001_task-SP_run-01_ieeg.vhdr`: 1 channels
+- `sub-005_ses-001_task-SP_run-02_ieeg.vhdr`: 5 channels
+- `sub-005_ses-001_task-SP_run-03_ieeg.vhdr`: 6 channels
+- `sub-005_ses-001_task-SP_run-04_ieeg.vhdr`: 3 channels
+- `sub-006_ses-001_task-FR_run-01_ieeg.vhdr`: 1 channels
+- `sub-006_ses-001_task-PAL_run-01_ieeg.vhdr`: 1 channels
+- `sub-007_ses-001_task-AP_run-01_ieeg.vhdr`: 1 channels
+- `sub-007_ses-001_task-FR_run-01_ieeg.vhdr`: 1 channels
+- `sub-007_ses-001_task-PAL_run-01_ieeg.vhdr`: 1 channels
+- `sub-007_ses-001_task-SP_run-01_ieeg.vhdr`: 1 channels
+- `sub-008_ses-001_task-SP_run-01_ieeg.vhdr`: 1 channels
+- `sub-009_ses-001_task-PAL_run-01_ieeg.vhdr`: 70 channels
+- `sub-010_ses-001_task-FR_run-01_ieeg.vhdr`: 1 channels
+- `sub-010_ses-001_task-SP_run-01_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-AP_run-01_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-AP_run-02_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-FR_run-01_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-FR_run-02_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-PAL_run-01_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-PAL_run-02_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-SP_run-01_ieeg.vhdr`: 1 channels
+- `sub-011_ses-001_task-SP_run-02_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-AP_run-01_ieeg.vhdr`: 12 channels
+- `sub-012_ses-001_task-AP_run-03_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-AP_run-04_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-FR_run-01_ieeg.vhdr`: 12 channels
+- `sub-012_ses-001_task-FR_run-02_ieeg.vhdr`: 12 channels
+- `sub-012_ses-001_task-FR_run-03_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-FR_run-04_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-PAL_run-01_ieeg.vhdr`: 12 channels
+- `sub-012_ses-001_task-PAL_run-02_ieeg.vhdr`: 12 channels
+- `sub-012_ses-001_task-PAL_run-03_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-PAL_run-04_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-SP_run-01_ieeg.vhdr`: 12 channels
+- `sub-012_ses-001_task-SP_run-03_ieeg.vhdr`: 1 channels
+- `sub-012_ses-001_task-SP_run-04_ieeg.vhdr`: 1 channels
+- `sub-017_ses-001_task-AP_run-01_ieeg.vhdr`: 40 channels
+- `sub-017_ses-001_task-AP_run-02_ieeg.vhdr`: 45 channels
+- `sub-017_ses-001_task-FR_run-01_ieeg.vhdr`: 41 channels
+- `sub-017_ses-001_task-FR_run-02_ieeg.vhdr`: 45 channels
+- `sub-017_ses-001_task-PAL_run-01_ieeg.vhdr`: 40 channels
+- `sub-017_ses-001_task-PAL_run-02_ieeg.vhdr`: 45 channels
+- `sub-017_ses-001_task-SP_run-01_ieeg.vhdr`: 40 channels
+- `sub-017_ses-001_task-SP_run-02_ieeg.vhdr`: 40 channels
+- `sub-017_ses-001_task-SP_run-03_ieeg.vhdr`: 45 channels
+- `sub-019_ses-001_task-AP_run-01_ieeg.vhdr`: 4 channels
+- `sub-019_ses-001_task-FR_run-01_ieeg.vhdr`: 4 channels
+- `sub-019_ses-001_task-PAL_run-01_ieeg.vhdr`: 4 channels
+- `sub-019_ses-001_task-SP_run-01_ieeg.vhdr`: 4 channels
+- `sub-020_ses-001_task-AP_run-01_ieeg.vhdr`: 2 channels
+- `sub-020_ses-001_task-AP_run-02_ieeg.vhdr`: 2 channels
+- `sub-020_ses-001_task-FR_run-01_ieeg.vhdr`: 2 channels
+- `sub-020_ses-001_task-FR_run-02_ieeg.vhdr`: 2 channels
+- `sub-020_ses-001_task-PAL_run-01_ieeg.vhdr`: 2 channels
+- `sub-020_ses-001_task-PAL_run-02_ieeg.vhdr`: 2 channels
+- `sub-020_ses-001_task-SP_run-01_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-AP_run-01_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-AP_run-02_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-AP_run-03_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-FR_run-01_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-FR_run-02_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-FR_run-03_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-PAL_run-01_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-PAL_run-02_ieeg.vhdr`: 4 channels
+- `sub-023_ses-001_task-PAL_run-03_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-SP_run-01_ieeg.vhdr`: 6 channels
+- `sub-023_ses-001_task-SP_run-02_ieeg.vhdr`: 2 channels
+- `sub-023_ses-001_task-SP_run-03_ieeg.vhdr`: 2 channels
+
+Events that start after the end of the data were removed from events.tsv (they cannot be placed in the signal):
+
+- `sub-003_ses-001_task-AP_run-01_events.tsv`: 43 events removed (onsets up to 537.712941 s; data end 469.911 s), 0 durations trimmed
+- `sub-006_ses-001_task-PAL_run-01_events.tsv`: 2 events removed (onsets up to 2114.06901 s; data end 2110.735 s), 1 durations trimmed
