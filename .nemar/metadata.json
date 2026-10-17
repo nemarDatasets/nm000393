@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Cimbalnik-2022-intracranial-10.1038/s41597-021-01099-z)",
-  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic and Wroclaw Medical University, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset consolidates 16 subjects and 100 runs from the mostwiedzy.pl collection of per-patient records, with task events, electrode information and 150 Hz gaze and pupil physiology.",
-  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were tracked at up to 150 Hz with an i4tracking eye tracker (Medicton) on a 24-inch screen (1680x1050 px) at about 60 cm viewing distance. Source MEF3 data were converted losslessly to BrainVision format, and the eye-tracker channels were stored as physio TSV files.",
+  "description": "This dataset provides stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic and Wroclaw Medical University. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks while gaze and pupil size were tracked. It reorganizes 16 patient records from the mostwiedzy.pl collection into one BIDS dataset with 16 subjects and 100 runs.",
+  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded at up to 150 Hz with an i4tracking eye tracker (Medicton). Participants viewed a 24-inch screen (1680x1050 px) from about 60 cm. Source MEF3 data were converted losslessly to BrainVision format, and the eye-tracker channels were written as physio TSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -180,5 +180,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cdf4ff7e7e5ad80a94c54b1f3909da69d35307549ce930fbe67ec4fac08cc1cb"
+  "source_hash": "36d025411bfcf0e456681503ae7ceb500f36d27ac5e23473cd15567c0718a927"
 }
