@@ -7,6 +7,8 @@ mostwiedzy.pl ("Bridge of Data", Gdansk University of Technology) collection "In
 recordings from the human brain during memory tasks with pupilometry" (records MC_002 ... MC_0024, one patient per record,
 16 of its 17 records, license CC BY; see "Excluded source records" below) into one BIDS dataset: 16 subjects, 100 runs.
 
+All 16 subjects are Mayo Clinic patients (participants.tsv and every `*_ieeg.json` InstitutionName: "Mayo Clinic"). Wroclaw Medical University appears here only because the mostwiedzy "Ethical papers" field, copied verbatim under "Ethics approval", is identical on every record; no subject in this dataset was recorded in Wroclaw. The group's Brno (St. Anne's University Hospital) and Wroclaw recordings are a separate dataset, nm000576 (Cimbalnik et al. 2025, EBRAINS), which shares no patients or recordings with this one.
+
 Data descriptor: Cimbalnik J. et al. (2022) Intracranial electrophysiological recordings from the human brain during memory
 tasks with pupillometry. Scientific Data 9:6. https://doi.org/10.1038/s41597-021-01099-z (covers sub-003..sub-012).
 Analysis code: https://gitlab.com/brainandmindlab/memory_encoding
