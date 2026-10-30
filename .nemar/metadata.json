@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Cimbalnik-2022-intracranial-10.1038/s41597-021-01099-z)",
-  "description": "Stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset reconstructs 16 of the 17 records (MC_002 to MC_0024) of the mostwiedzy.pl collection (100 runs). Record MC_004 (doi:10.34808/vjt9-vk46, sub-004) is excluded because its published archive is truncated at the source. Speech audio (microphone channel) is omitted for privacy; vocalisation event markers are kept. The accompanying Scientific Data descriptor covers only sub-003..sub-012.",
-  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz. Participants viewed a 24-inch screen (1680x1050 px) from about 60 cm. Data were de-identified and converted from MEF3 to BrainVision format losslessly.",
+  "description": "Stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, collected with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset reconstructs per-patient records from the mostwiedzy.pl collection, with iEEG sampled at 32 kHz, task event markers and 150 Hz gaze and pupil channels.",
+  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing). Task events were TTL-annotated. Gaze and pupil size were recorded at up to 150 Hz with an i4tracking eye tracker (Medicton) on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified and converted from MEF3 to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -48,15 +48,6 @@
     },
     {
       "term": "free recall"
-    },
-    {
-      "term": "paired associates"
-    },
-    {
-      "term": "smooth pursuit"
-    },
-    {
-      "term": "anti-saccade"
     },
     {
       "term": "Epilepsy",
@@ -184,10 +175,12 @@
     ".gz",
     ".json",
     ".md",
+    ".py",
+    ".sh",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "28868824723cf25c5f224f11eeac81a4b2e02840b853f6690faeafdf0d125021"
+  "source_hash": "0a5ab308b519a3b2a1ee8f4d7aec7e2e3fc827ac7c24a265a56536b5bcb49a99"
 }
