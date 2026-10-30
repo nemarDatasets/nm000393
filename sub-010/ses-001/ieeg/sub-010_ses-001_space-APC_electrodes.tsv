@@ -21,7 +21,7 @@ LP_05	-44.65	9.35	59.97	2	Pt	PMT	LP	ring	parietal (peri-central) operculum
 LP_06	-48.01	9.25	60.36	2	Pt	PMT	LP	ring	parietal (peri-central) operculum
 LP_07	-51.37	9.15	60.74	2	Pt	PMT	LP	ring	parietal (peri-central) operculum
 LP_08	-54.73	9.05	61.13	2	Pt	PMT	LP	ring	parietal (peri-central) operculum
-LA_12	0.0	0.0	0.0	2	Pt	PMT	LA	ring	middle temporal gyrus
+LA_12	n/a	n/a	n/a	2	Pt	PMT	LA	ring	middle temporal gyrus
 LB_01	-19.93	5.19	35.02	2	Pt	PMT	LB	ring	hippocampus
 LB_02	-23.45	5.26	35.52	2	Pt	PMT	LB	ring	hippocampus
 LB_03	-26.98	5.33	36.02	2	Pt	PMT	LB	ring	hippocampus
@@ -34,7 +34,7 @@ LB_08	-44.59	5.68	38.53	2	Pt	PMT	LB	ring	middle temporal gyrus
 LB_09	-48.11	5.75	39.04	2	Pt	PMT	LB	ring	middle temporal gyrus
 LB_10	-51.64	5.82	39.54	2	Pt	PMT	LB	ring	middle temporal gyrus
 LB_11	-55.16	5.89	40.04	2	Pt	PMT	LB	ring	middle temporal gyrus
-LB_12	0.0	0.0	0.0	2	Pt	PMT	LB	ring	middle temporal gyrus
+LB_12	n/a	n/a	n/a	2	Pt	PMT	LB	ring	middle temporal gyrus
 LC_01	-19.79	-8.21	44.74	2	Pt	PMT	LC	ring	hippocampus
 LC_02	-23.27	-8.41	45.12	2	Pt	PMT	LC	ring	hippocampus
 LC_03	-26.75	-8.61	45.51	2	Pt	PMT	LC	ring	hippocampus
@@ -93,7 +93,7 @@ LY_12	-39.3	17.55	77.8	2	Pt	PMT	LY	ring	precentral gyrus
 LY_13	-42.82	17.31	77.95	2	Pt	PMT	LY	ring	precentral gyrus
 LY_14	-46.35	17.07	78.09	2	Pt	PMT	LY	ring	precentral gyrus
 LY_15	-49.87	16.82	78.24	2	Pt	PMT	LY	ring	precentral gyrus
-LY_16	0.0	0.0	0.0	2	Pt	PMT	LY	ring	precentral gyrus
+LY_16	n/a	n/a	n/a	2	Pt	PMT	LY	ring	precentral gyrus
 LZ_01	-0.24	-13.14	76.46	2	Pt	PMT	LZ	ring	posterior cingulate
 LA_08	-40.44	14.21	32.34	2	Pt	PMT	LA	ring	middle temporal gyrus
 LZ_02	-3.7	-13.35	76.47	2	Pt	PMT	LZ	ring	posterior cingulate

@@ -145,3 +145,23 @@ Events that start after the end of the data were removed from events.tsv (they c
 
 - `sub-003_ses-001_task-AP_run-01_events.tsv`: 43 events removed (onsets up to 537.712941 s; data end 469.911 s), 0 durations trimmed
 - `sub-006_ses-001_task-PAL_run-01_events.tsv`: 2 events removed (onsets up to 2114.06901 s; data end 2110.735 s), 1 durations trimmed
+
+## Eye-tracker files, coordinates and event rows (Oct 2026)
+**Eye-tracker files.** The `*_recording-eyetracker_physio.tsv.gz` files are not on a regular 150 Hz grid: per file, the number
+of rows is 7-104 % (median 65 %) of 150 Hz x the iEEG run duration (all 100 files, Voyager Job,
+`code/jfb1030_physio_nm000393.py`). The source gives no per-sample time for these rows, so row k is not at
+k/150 s, and the gaze and pupil traces cannot be put on the iEEG clock from these files (an external review also found that
+the gaze does not follow the cued saccades). In 23 files some values lie at or just below 2147483647, the int32 maximum;
+treat them as invalid. Use these files for whole-run summaries only. `SamplingFrequency` 150 is the
+nominal rate stated by the source.
+
+**Electrode coordinates.** Rows at exactly (0, 0, 0) mark contacts without a position in the source (sub-003: 4 of 128, sub-005: 7 of 128, sub-006: 1 of 128, sub-007: 41 of 128, sub-008: 5 of 128, sub-009: 11 of 70, sub-010: 3 of 118, sub-011: 27 of 128, sub-012: 15 of 128, sub-017: 20 of 128, sub-021: 44 of 144, sub-023: 9 of 128);
+their x/y/z are now n/a. For sub-019, sub-020, sub-021, sub-023, sub-024 the source coordsystem says ACPC (mm), but most contacts lie more than 150 mm
+from the origin (sub-019: 134 of 161, max 204 mm, sub-020: 161 of 161, max 268 mm, sub-021: 100 of 100, max 246 mm, sub-023: 119 of 119, max 496 mm, sub-024: 42 of 42, max 207 mm), which is not possible in
+ACPC millimetres; their `iEEGCoordinateSystem` is now `Other` (the source text is kept in the description). The frame of
+those coordinates is not stated by the source; use them for contact order and grouping only.
+
+**Event rows.** The source events.tsv files repeat many TTL markers: an unlabelled row (`trial_type` n/a) with the same
+onset, sample and value as a labelled row. These 13932 exact repeats were removed; the 13687 unlabelled
+rows with no labelled twin are kept. sub-012 AP run-04 holds one `wordstart_17` row (value 177, 60 ms after a fixation
+marker), a free-recall label in an anti-saccade run; it is kept as in the source.

@@ -46,12 +46,12 @@ RO_07	30.38	61.6	26.35	2	Pt	PMT	RO	ring	posterior orbital gyrus
 RO_08	33.97	61.16	27.34	2	Pt	PMT	RO	ring	inferior frontal gyrus
 RO_09	37.56	60.72	28.32	2	Pt	PMT	RO	ring	inferior frontal gyrus
 RO_10	4.29	63.54	19.62	2	Pt	PMT	RO	ring	inferior frontal gyrus
-RO_11	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
-RO_12	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
-RO_13	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
-RO_14	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_11	n/a	n/a	n/a	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_12	n/a	n/a	n/a	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_13	n/a	n/a	n/a	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_14	n/a	n/a	n/a	2	Pt	PMT	RO	ring	inferior frontal gyrus
 RAB_03	23.88	12.02	21.64	2	Pt	PMT	RAB	ring	amygdala
-RO_15	0.0	0.0	0.0	2	Pt	PMT	RO	ring	inferior frontal gyrus
+RO_15	n/a	n/a	n/a	2	Pt	PMT	RO	ring	inferior frontal gyrus
 RX_01	7.0	57.32	47.93	2	Pt	PMT	RX	ring	anterior cingulate
 RX_02	10.53	57.58	48.31	2	Pt	PMT	RX	ring	wm
 RX_03	14.06	57.85	48.69	2	Pt	PMT	RX	ring	wm
@@ -66,8 +66,8 @@ RX_10	7.0	57.32	47.93	2	Pt	PMT	RX	ring	middle frontal gyrus
 RX_11	42.3	59.95	51.73	2	Pt	PMT	RX	ring	middle frontal gyrus
 RX_12	45.83	60.21	52.11	2	Pt	PMT	RX	ring	middle frontal gyrus
 RX_13	49.36	60.47	52.49	2	Pt	PMT	RX	ring	middle frontal gyrus
-RX_14	0.0	0.0	0.0	2	Pt	PMT	RX	ring	middle frontal gyrus
-RX_15	0.0	0.0	0.0	2	Pt	PMT	RX	ring	middle frontal gyrus
+RX_14	n/a	n/a	n/a	2	Pt	PMT	RX	ring	middle frontal gyrus
+RX_15	n/a	n/a	n/a	2	Pt	PMT	RX	ring	middle frontal gyrus
 RY_01	6.92	27.26	73.28	2	Pt	PMT	RY	ring	mid cingulate
 RY_02	10.47	27.08	74.04	2	Pt	PMT	RY	ring	wm
 RY_03	14.02	26.91	74.8	2	Pt	PMT	RY	ring	wm
@@ -79,12 +79,12 @@ RY_07	33.12	27.08	78.77	2	Pt	PMT	RY	ring	wm
 RY_08	36.84	27.13	79.5	2	Pt	PMT	RY	ring	wm
 RY_09	40.57	27.18	80.23	2	Pt	PMT	RY	ring	precentral gyrus
 RY_10	6.92	27.26	73.28	2	Pt	PMT	RY	ring	precentral gyrus
-RY_11	0.0	0.0	0.0	2	Pt	PMT	RY	ring	precentral gyrus
-RY_12	0.0	0.0	0.0	2	Pt	PMT	RY	ring	precentral gyrus
-RY_13	0.0	0.0	0.0	2	Pt	PMT	RY	ring	precentral gyrus
-RY_14	0.0	0.0	0.0	2	Pt	PMT	RY	ring	precentral gyrus
+RY_11	n/a	n/a	n/a	2	Pt	PMT	RY	ring	precentral gyrus
+RY_12	n/a	n/a	n/a	2	Pt	PMT	RY	ring	precentral gyrus
+RY_13	n/a	n/a	n/a	2	Pt	PMT	RY	ring	precentral gyrus
+RY_14	n/a	n/a	n/a	2	Pt	PMT	RY	ring	precentral gyrus
 RAB_06	33.81	-3.27	28.03	2	Pt	PMT	RAB	ring	wm
-RY_15	0.0	0.0	0.0	2	Pt	PMT	RY	ring	precentral gyrus
+RY_15	n/a	n/a	n/a	2	Pt	PMT	RY	ring	precentral gyrus
 RN_01	10.44	37.51	87.2	2	Pt	PMT	RN	ring	superior frontal gyrus/ lesion
 RN_02	13.92	37.84	88.22	2	Pt	PMT	RN	ring	superior frontal gyrus/ lesion
 RN_03	17.4	38.17	89.24	2	Pt	PMT	RN	ring	superior frontal gyrus/ lesion
@@ -92,12 +92,12 @@ RN_04	20.88	38.5	90.26	2	Pt	PMT	RN	ring	superior frontal gyrus/ lesion
 RN_05	24.36	38.83	91.28	2	Pt	PMT	RN	ring	middle frontal gyrus
 RN_06	27.84	39.16	92.3	2	Pt	PMT	RN	ring	middle frontal gyrus
 RN_07	31.31	39.48	93.31	2	Pt	PMT	RN	ring	middle frontal gyrus
-RN_08	0.0	0.0	0.0	2	Pt	PMT	RN	ring	middle frontal gyrus
-RN_09	0.0	0.0	0.0	2	Pt	PMT	RN	ring	middle frontal gyrus
+RN_08	n/a	n/a	n/a	2	Pt	PMT	RN	ring	middle frontal gyrus
+RN_09	n/a	n/a	n/a	2	Pt	PMT	RN	ring	middle frontal gyrus
 RAB_07	35.87	-6.03	29.34	2	Pt	PMT	RAB	ring	wm
 RN_10	10.44	37.51	87.2	2	Pt	PMT	RN	ring	middle frontal gyrus
-RN_11	0.0	0.0	0.0	2	Pt	PMT	RN	ring	middle frontal gyrus
-RN_12	0.0	0.0	0.0	2	Pt	PMT	RN	ring	middle frontal gyrus
+RN_11	n/a	n/a	n/a	2	Pt	PMT	RN	ring	middle frontal gyrus
+RN_12	n/a	n/a	n/a	2	Pt	PMT	RN	ring	middle frontal gyrus
 RLA_01	11.45	42.01	77.59	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RLA_02	12.89	42.34	80.91	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RLA_03	14.33	42.67	84.23	2	Pt	PMT	RLA	ring	superior frontal gyrus
@@ -106,8 +106,8 @@ RLA_05	17.2	43.32	90.87	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RLA_06	18.64	43.65	94.18	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RLA_07	20.08	43.98	97.5	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RAB_08	37.94	-8.78	30.66	2	Pt	PMT	RAB	ring	wm
-RLA_08	0.0	0.0	0.0	2	Pt	PMT	RLA	ring	superior frontal gyrus
-RLA_09	0.0	0.0	0.0	2	Pt	PMT	RLA	ring	superior frontal gyrus
+RLA_08	n/a	n/a	n/a	2	Pt	PMT	RLA	ring	superior frontal gyrus
+RLA_09	n/a	n/a	n/a	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RLA_10	11.45	42.01	77.59	2	Pt	PMT	RLA	ring	superior frontal gyrus
 RLP_01	7.71	27.78	82.53	2	Pt	PMT	RLP	ring	superior frontal gyrus/ lesion
 RLP_02	10.47	28.39	84.73	2	Pt	PMT	RLP	ring	superior frontal gyrus/ lesion
@@ -120,8 +120,8 @@ RAB_09	40.0	-11.54	31.98	2	Pt	PMT	RAB	ring	wm
 RLP_08	27.02	32.04	97.95	2	Pt	PMT	RLP	ring	superior frontal gyrus
 RLP_09	29.78	32.65	100.15	2	Pt	PMT	RLP	ring	superior frontal gyrus
 RLP_10	7.71	27.78	82.53	2	Pt	PMT	RLP	ring	superior frontal gyrus
-RLP_11	0.0	0.0	0.0	2	Pt	PMT	RLP	ring	superior frontal gyrus
-RLP_12	0.0	0.0	0.0	2	Pt	PMT	RLP	ring	superior frontal gyrus
+RLP_11	n/a	n/a	n/a	2	Pt	PMT	RLP	ring	superior frontal gyrus
+RLP_12	n/a	n/a	n/a	2	Pt	PMT	RLP	ring	superior frontal gyrus
 RV_01	36.49	36.43	31.11	2	Pt	PMT	RV	ring	anterior insula
 RV_02	36.18	35.24	34.66	2	Pt	PMT	RV	ring	anterior insula
 RV_03	35.86	34.04	38.21	2	Pt	PMT	RV	ring	anterior insula

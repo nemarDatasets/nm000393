@@ -13,34 +13,34 @@
   ],
   "LEFT_PUPIL_SIZE": {
     "Units": "px2",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "LEFT_X_COORD": {
     "Units": "px",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "LEFT_Y_COORD": {
     "Units": "px",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "RIGHT_PUPIL_SIZE": {
     "Units": "px2",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "RIGHT_X_COORD": {
     "Units": "px",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "RIGHT_Y_COORD": {
     "Units": "px",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "SCREEN_X": {
     "Units": "px",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   },
   "SCREEN_Y": {
     "Units": "px",
-    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session"
+    "Description": "Eye tracker channel (i4tracking, Medicton) stored in the source MEF session. Rows are not evenly spaced in time: the files hold 7-104 % (median 65 %) of 150 Hz x run duration, so row k is not at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 (the int32 maximum) are invalid samples. See README, Eye-tracker files."
   }
 }

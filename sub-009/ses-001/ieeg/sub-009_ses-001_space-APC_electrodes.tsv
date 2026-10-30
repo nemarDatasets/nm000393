@@ -1,7 +1,7 @@
 name	x	y	z	size	material	manufacturer	group	type	anatomy_structure
-LA_01	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
-LA_10	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
-LK_12	0.0	0.0	0.0	2	Pt	PMT	LK	ring	parietal operculum (postcentral gyrus)
+LA_01	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
+LA_10	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
+LK_12	n/a	n/a	n/a	2	Pt	PMT	LK	ring	parietal operculum (postcentral gyrus)
 LV_01	-37.59	37.23	44.09	2	Pt	PMT	LV	ring	anterior insula
 LV_02	-37.03	35.36	47.22	2	Pt	PMT	LV	ring	anterior insula
 LV_03	-36.47	33.49	50.36	2	Pt	PMT	LV	ring	anterior insula
@@ -11,7 +11,7 @@ LV_06	-34.78	27.89	59.75	2	Pt	PMT	LV	ring	anterior insula
 LV_07	-34.22	26.02	62.89	2	Pt	PMT	LV	ring	anterior insula
 LV_08	-33.66	24.15	66.02	2	Pt	PMT	LV	ring	anterior insula
 LV_09	-30.56	9.42	90.0	2	Pt	PMT	LV	ring	wm
-LA_11	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
+LA_11	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
 LV_10	-30.0	7.59	93.1	2	Pt	PMT	LV	ring	precentral gyrus
 LV_11	-29.45	5.76	96.2	2	Pt	PMT	LV	ring	postcentral gyrus
 LV_12	-28.89	3.93	99.3	2	Pt	PMT	LV	ring	postcentral gyrus
@@ -22,7 +22,7 @@ LV_16	-26.67	-3.39	111.71	2	Pt	PMT	LV	ring	postcentral gyrus
 LP_01	-50.3	9.06	51.79	2	Pt	PMT	LP	ring	superior temporal gyrus
 LP_02	-48.99	11.67	54.03	2	Pt	PMT	LP	ring	superior temporal gyrus
 LP_03	-47.68	14.28	56.28	2	Pt	PMT	LP	ring	superior temporal gyrus
-LA_12	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
+LA_12	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
 LP_04	-46.37	16.89	58.52	2	Pt	PMT	LP	ring	posterior insula
 LP_05	-45.06	19.5	60.77	2	Pt	PMT	LP	ring	posterior insula
 LP_06	-43.75	22.11	63.01	2	Pt	PMT	LP	ring	posterior insula
@@ -39,7 +39,7 @@ LB_04	-28.01	10.77	41.04	2	Pt	PMT	LB	ring	hippocampus
 LB_05	-31.38	10.28	42.01	2	Pt	PMT	LB	ring	hippocampus
 LB_06	-34.74	9.79	42.98	2	Pt	PMT	LB	ring	claustrum
 LB_07	-38.11	9.3	43.96	2	Pt	PMT	LB	ring	wm
-LA_02	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
+LA_02	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
 LB_08	-41.48	8.81	44.93	2	Pt	PMT	LB	ring	superior temporal gyrus
 LB_09	-44.84	8.32	45.9	2	Pt	PMT	LB	ring	superior temporal gyrus
 LB_10	-48.21	7.83	46.88	2	Pt	PMT	LB	ring	middle temporal gyrus
@@ -48,9 +48,9 @@ LB_12	-54.94	6.85	48.82	2	Pt	PMT	LB	ring	middle temporal gyrus
 LB_13	-58.31	6.36	49.79	2	Pt	PMT	LB	ring	middle temporal gyrus
 LB_14	-61.67	5.87	50.77	2	Pt	PMT	LB	ring	middle temporal gyrus
 LB_15	-65.04	5.38	51.74	2	Pt	PMT	LB	ring	middle temporal gyrus
-LB_16	0.0	0.0	0.0	2	Pt	PMT	LB	ring	middle temporal gyrus
+LB_16	n/a	n/a	n/a	2	Pt	PMT	LB	ring	middle temporal gyrus
 LC_01	-26.21	-6.25	57.51	2	Pt	PMT	LC	ring	wm
-LA_03	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
+LA_03	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
 LC_02	-29.54	-7.56	57.84	2	Pt	PMT	LC	ring	wm
 LC_03	-32.86	-8.87	58.17	2	Pt	PMT	LC	ring	wm
 LC_04	-36.19	-10.18	58.5	2	Pt	PMT	LC	ring	wm
@@ -61,10 +61,10 @@ LC_08	-49.5	-15.42	59.82	2	Pt	PMT	LC	ring	middle temporal gyrus
 LC_09	-52.83	-16.73	60.15	2	Pt	PMT	LC	ring	middle temporal gyrus
 LC_10	-56.16	-18.04	60.48	2	Pt	PMT	LC	ring	middle temporal gyrus
 LC_11	-59.48	-19.35	60.81	2	Pt	PMT	LC	ring	middle temporal gyrus
-LA_04	0.0	0.0	0.0	2	Pt	PMT	LA	ring	
+LA_04	n/a	n/a	n/a	2	Pt	PMT	LA	ring	
 LC_12	-62.81	-20.66	61.14	2	Pt	PMT	LC	ring	middle temporal gyrus
-LC_13	0.0	0.0	0.0	2	Pt	PMT	LC	ring	middle temporal gyrus
-LC_14	0.0	0.0	0.0	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_13	n/a	n/a	n/a	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_14	n/a	n/a	n/a	2	Pt	PMT	LC	ring	middle temporal gyrus
 LX_01	-6.3	61.0	48.31	2	Pt	PMT	LX	ring	anterior cingulate
 LX_02	-8.76	62.11	50.47	2	Pt	PMT	LX	ring	anterior cingulate
 LX_03	-11.22	63.23	52.63	2	Pt	PMT	LX	ring	anterior cingulate

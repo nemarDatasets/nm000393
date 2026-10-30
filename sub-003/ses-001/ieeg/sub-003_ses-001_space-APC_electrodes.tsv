@@ -34,8 +34,8 @@ RV_01	45.4	38.9	51.0	2	Pt	PMT	RV	ring	anterior insula
 RV_02	44.5	38.3	54.5	2	Pt	PMT	RV	ring	anterior insula
 RA_13	62.7	43.5	24.9	2	Pt	PMT	RA	ring	middle temporal gyrus
 RA_14	65.9	44.9	24.4	2	Pt	PMT	RA	ring	middle temporal gyrus
-RA_15	0.0	0.0	0.0	2	Pt	PMT	RA	ring	middle temporal gyrus
-RA_16	0.0	0.0	0.0	2	Pt	PMT	RA	ring	middle temporal gyrus
+RA_15	n/a	n/a	n/a	2	Pt	PMT	RA	ring	middle temporal gyrus
+RA_16	n/a	n/a	n/a	2	Pt	PMT	RA	ring	middle temporal gyrus
 RC_01	30.4	0.4	61.5	2	Pt	PMT	RC	ring	hippocampus
 RC_02	33.7	0.3	60.0	2	Pt	PMT	RC	ring	hippocampus
 RC_03	36.8	-0.1	58.8	2	Pt	PMT	RC	ring	hippocampus
@@ -67,8 +67,8 @@ RPH_11	53.6	-21.5	76.1	2	Pt	PMT	RPH	ring	wm
 RPH_12	56.4	-22.1	79.0	2	Pt	PMT	RPH	ring	superior temporal gyrus
 RPH_13	59.3	-22.7	81.8	2	Pt	PMT	RPH	ring	superior temporal gyrus
 RPH_14	62.1	-23.3	84.6	2	Pt	PMT	RPH	ring	superior temporal gyrus
-RPH_15	0.0	0.0	0.0	2	Pt	PMT	RPH	ring	superior temporal gyrus
-RPH_16	0.0	0.0	0.0	2	Pt	PMT	RPH	ring	superior temporal gyrus
+RPH_15	n/a	n/a	n/a	2	Pt	PMT	RPH	ring	superior temporal gyrus
+RPH_16	n/a	n/a	n/a	2	Pt	PMT	RPH	ring	superior temporal gyrus
 RAH_01	20.1	-17.6	57.4	2	Pt	PMT	RAH	ring	occipital cortex
 RAH_02	23.5	-17.3	57.9	2	Pt	PMT	RAH	ring	occipital cortex
 RAH_03	26.8	-16.9	58.5	2	Pt	PMT	RAH	ring	occipital cortex

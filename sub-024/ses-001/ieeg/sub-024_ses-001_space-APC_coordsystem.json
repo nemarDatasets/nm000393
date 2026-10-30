@@ -1,8 +1,8 @@
 {
   "IntendedFor": "Clinic",
-  "iEEGCoordinateSystem": "ACPC",
+  "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "mm",
-  "iEEGCoordinateSystemDescription": "Coordinate system with the origin at anterior commissure (AC), negative y-axis going through the posterior commissure (PC), z-axis going to a mid-hemisperic point which lies superior to the AC-PC line, x-axis going to the right",
+  "iEEGCoordinateSystemDescription": "The source coordsystem.json states ACPC in mm (origin at the anterior commissure), but 42 of 42 contacts lie more than 150 mm from that origin (maximum 207 mm), which cannot be the case for intracranial contacts in ACPC millimetres. The frame actually used is not stated by the source, so it is given as Other; coordinates are as released (rows at exactly 0,0,0 set to n/a). Source text: Coordinate system with the origin at anterior commissure (AC), negative y-axis going through the posterior commissure (PC), z-axis going to a mid-hemisperic point which lies superior to the AC-PC line, x-axis going to the right",
   "iEEGCoordinateProcessingDescription": "surface_projection",
   "iEEGCoordinateProcessingReference": "Hermes et al., 2010 JNeuroMeth"
 }

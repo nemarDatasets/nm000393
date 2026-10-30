@@ -67,8 +67,8 @@ LC_11	-57.66	-22.14	57.39	2	Pt	PMT	LC	ring	middle temporal gyrus
 LC_12	-61.25	-22.75	57.06	2	Pt	PMT	LC	ring	middle temporal gyrus
 LC_13	-64.83	-23.37	56.74	2	Pt	PMT	LC	ring	middle temporal gyrus
 LC_14	-68.42	-23.98	56.41	2	Pt	PMT	LC	ring	middle temporal gyrus
-LC_15	0.0	0.0	0.0	2	Pt	PMT	LC	ring	middle temporal gyrus
-LC_16	0.0	0.0	0.0	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_15	n/a	n/a	n/a	2	Pt	PMT	LC	ring	middle temporal gyrus
+LC_16	n/a	n/a	n/a	2	Pt	PMT	LC	ring	middle temporal gyrus
 LO_01	-11.64	56.42	25.46	2	Pt	PMT	LO	ring	gyrus rectus
 LO_02	-14.94	57.08	26.59	2	Pt	PMT	LO	ring	gyrus rectus
 LO_03	-18.24	57.73	27.71	2	Pt	PMT	LO	ring	gyrus rectus
@@ -81,12 +81,12 @@ LO_08	-34.75	61.02	33.35	2	Pt	PMT	LO	ring	posterior orbital gyrus
 LO_09	-38.05	61.68	34.48	2	Pt	PMT	LO	ring	posterior orbital gyrus
 LO_10	-41.35	62.33	35.6	2	Pt	PMT	LO	ring	posterior orbital gyrus
 LO_11	-44.65	62.99	36.73	2	Pt	PMT	LO	ring	inferior frontal gyrus
-LO_12	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
-LO_13	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_12	n/a	n/a	n/a	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_13	n/a	n/a	n/a	2	Pt	PMT	LO	ring	inferior frontal gyrus
 LA_06	-37.46	17.02	38.21	2	Pt	PMT	LA	ring	amygdala
-LO_14	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
-LO_15	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
-LO_16	0.0	0.0	0.0	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_14	n/a	n/a	n/a	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_15	n/a	n/a	n/a	2	Pt	PMT	LO	ring	inferior frontal gyrus
+LO_16	n/a	n/a	n/a	2	Pt	PMT	LO	ring	inferior frontal gyrus
 LX_01	-3.87	54.15	43.14	2	Pt	PMT	LX	ring	anterior cingulate
 LX_02	-7.3	54.37	44.22	2	Pt	PMT	LX	ring	anterior cingulate
 LX_03	-10.73	54.58	45.31	2	Pt	PMT	LX	ring	anterior cingulate
