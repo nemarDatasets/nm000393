@@ -165,3 +165,17 @@ those coordinates is not stated by the source; use them for contact order and gr
 onset, sample and value as a labelled row. These 13932 exact repeats were removed; the 13687 unlabelled
 rows with no labelled twin are kept. sub-012 AP run-04 holds one `wordstart_17` row (value 177, 60 ms after a fixation
 marker), a free-recall label in an anti-saccade run; it is kept as in the source.
+
+## Known issues (Nov 2026)
+- Three pairs of runs are byte-identical: `sub-012_ses-001_task-FR` run-01 = run-02, `sub-012_ses-001_task-PAL` run-01 =
+  run-02 and `sub-017_ses-001_task-SP` run-01 = run-02. In each pair the two `.eeg` files have the same git-annex key
+  (SHA256E, the sha256 of the whole file), `_ieeg.json`, `_channels.tsv`, `_events.tsv`, `_recording-eyetracker_physio.json`
+  and the `scans.tsv` `acq_time` are identical, and `.vhdr`/`.vmrk` differ only in the file names they reference; only the
+  eye-tracker `_physio.tsv.gz` files differ. Count each pair as one iEEG recording when pooling. Both runs are kept as
+  converted (the run names come from the source session directories).
+- In sub-017, sub-021 and sub-023, the `_10` contact of every shaft with both contacts positioned (9, 7 and 9 shafts, 25
+  rows) had exactly the x, y and z of the shaft's `_01` contact in `electrodes.tsv`, while `anatomy_structure` differs in
+  23 of these 25 pairs. Two contacts of one shaft cannot share a position, and none of the files read for this check (this
+  dataset's `electrodes.tsv`, `coordsystem.json`, README and `code/`) says which row is right, so the x/y/z of the 25 `_10`
+  rows are n/a (`code/jfb1030_fix_nm000393.py`); their other columns are as released.
+- Receipt for both points: `code/receipts/2026-11-05_duplicate-runs-contact-10.md`.

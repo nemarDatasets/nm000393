@@ -6,6 +6,8 @@
           passed as <physio.json>.
   item 2  electrodes: rows at exactly (0, 0, 0) -> x/y/z n/a; sub-019..sub-024 (contacts up to hundreds of mm from the origin)
           coordsystem ACPC -> Other with the evidence in iEEGCoordinateSystemDescription. Values otherwise unchanged.
+          Nov 2026: a contact `_10` row at exactly the x/y/z of its shaft's `_01` row -> x/y/z n/a (25 rows in sub-017,
+          sub-021, sub-023; code/receipts/2026-11-05_duplicate-runs-contact-10.md).
   item 3  events: unlabelled TTL rows (trial_type n/a) that repeat a labelled row exactly (same onset, sample, value, duration 0)
           are removed (13,932 rows, no information lost); the stray `wordstart_17` row in sub-012 AP run-04 is kept and
           documented.
@@ -52,8 +54,15 @@ for f in sorted(glob.glob(os.path.join(ROOT, "sub-*/ses-*/ieeg/*_electrodes.tsv"
             r[ix] = r[iy] = r[iz] = "n/a"; nz += 1
         else:
             dist.append(math.sqrt(sum(a * a for a in v)))
+    i_n = h.index("name"); pos = {r[i_n]: (r[ix], r[iy], r[iz]) for r in rows}; n10 = 0
+    for r in rows:  # after the distance check, which stays on the rows as released
+        p = (r[ix], r[iy], r[iz])
+        if r[i_n].endswith("_10") and "n/a" not in p and pos.get(r[i_n][:-3] + "_01") == p:
+            r[ix] = r[iy] = r[iz] = "n/a"; n10 += 1
     if nz:
-        zero[sub] = (nz, len(rows)); wtext(f, "\n".join([L[0]] + ["\t".join(r) for r in rows]) + "\n")
+        zero[sub] = (nz, len(rows))
+    if nz or n10:
+        wtext(f, "\n".join([L[0]] + ["\t".join(r) for r in rows]) + "\n")
     nfar = sum(1 for d in dist if d > 150)
     if nfar:
         far[sub] = (nfar, len(dist), max(dist))
