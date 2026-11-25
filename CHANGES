@@ -1,3 +1,7 @@
+1.0.1 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Intracranial EEG with pupillometry during memory and eye-movement tasks'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.0 2026-11-05
   - README 'Known issues': sub-012 FR run-01/run-02, sub-012 PAL run-01/run-02 and sub-017 SP run-01/run-02 are
     byte-identical (same .eeg git-annex key, identical sidecars); both runs of each pair are kept.

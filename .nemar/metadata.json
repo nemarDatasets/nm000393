@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Cimbalnik-2022-intracranial-10.1038/s41597-021-01099-z)",
+  "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
   "description": "Stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, collected with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The dataset reorganizes the per-patient records of a mostwiedzy.pl collection into one BIDS dataset of 100 runs, with 32 kHz iEEG stored losslessly, 150 Hz eye-tracker physio data, and task events.",
   "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were measured with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified during conversion to MEF3 and then converted to BIDS BrainVision format.",
   "license": "CC-BY-4.0",
