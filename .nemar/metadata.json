@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "Stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, collected with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The dataset reorganizes the per-patient records of a mostwiedzy.pl collection into one BIDS dataset of 100 runs, with 32 kHz iEEG stored losslessly, 150 Hz eye-tracker physio data, and task events.",
-  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were measured with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified during conversion to MEF3 and then converted to BIDS BrainVision format.",
+  "description": "This dataset provides stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. It reconstructs the per-patient records of the mostwiedzy.pl collection on memory tasks with pupillometry as a single BIDS dataset of 100 runs, with 32 kHz iEEG and 150 Hz eye-tracker data. Of the collection's 17 records, 16 are included. Record MC_004 (doi:10.34808/vjt9-vk46, sub-004) is excluded because its published ieeg.zip is truncated at the source. The participants' spoken-response microphone audio channel is not republished, to protect voice identity; vocalisation event markers are kept.",
+  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from AdTech and PMT depth electrodes (5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz, using a 24-inch screen viewed from about 60 cm. Data were de-identified and converted from MEF3 to BrainVision format, losslessly.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,24 +38,30 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "memory"
-    },
-    {
       "term": "pupillometry"
     },
     {
       "term": "eye tracking"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "memory"
     },
     {
       "term": "free recall"
     },
     {
-      "term": "saccades"
+      "term": "paired associates"
+    },
+    {
+      "term": "smooth pursuit"
+    },
+    {
+      "term": "anti-saccade"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -171,7 +177,7 @@
     "ieeg"
   ],
   "sizes": [
-    "1.01 TB (290 files)"
+    "1.33 TB (327 files)"
   ],
   "formats": [
     ".eeg",
@@ -183,7 +189,8 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yml"
+    ".yml",
+    ".zip"
   ],
-  "source_hash": "68bed6d6ac08d38750c4a951c527d5f1f6beee3a6c73f56a57d0273fd8e564bd"
+  "source_hash": "69594f75b9a9efe6c446aaa4a066f2c7b9e1f639761b8ee01a58c81793ee200a"
 }
