@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset aggregates 16 subjects and 100 runs from a collection of per-patient records originally published on mostwiedzy.pl, with 32 kHz iEEG converted losslessly to BrainVision format and 150 Hz eye-tracker data stored as physio files.",
-  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from AdTech and PMT depth electrodes (5-10 mm spacing). Task events were TTL-annotated. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified and converted from MEF3 to BrainVision, with the eye-tracking channels written as physio TSV files.",
+  "description": "Stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired together with eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset consolidates per-patient records from the mostwiedzy.pl collection (100 runs) and includes TTL-annotated task events and 150 Hz gaze and pupil physiology channels.",
+  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz. Participants viewed a 24-inch screen (1680x1050 px) from about 60 cm. Data were de-identified and converted from MEF3 to BrainVision format losslessly.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,16 +38,16 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "memory"
+      "term": "pupillometry"
+    },
+    {
+      "term": "eye tracking"
     },
     {
       "term": "free recall"
     },
     {
-      "term": "pupillometry"
-    },
-    {
-      "term": "eye tracking"
+      "term": "memory"
     },
     {
       "term": "Epilepsy",
@@ -183,5 +183,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "77de10ca5b2c5ed3b91d715c276346d3fac2ba7d82e8c6f8739151bd6f98c135"
+  "source_hash": "cfed60c116f57d905394e80a3da5d158feb1aacda9c77b7888e2b16bc0b7c553"
 }
