@@ -2,7 +2,7 @@
   "Name": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Jan Cimbalnik",

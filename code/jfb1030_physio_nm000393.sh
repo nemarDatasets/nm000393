@@ -3,7 +3,7 @@
 set -uo pipefail
 R=/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005; H=$R/harness; G=$R/work/jfb1030/S5/work/G1/nm000393
 source $H/laneM_env.sh >/dev/null 2>&1; laneM_setup_home >/dev/null 2>&1
-export PATH="/home/bpinto/bin:/home/bpinto/bin/bun/bin:$PATH"
+export PATH="$HOME/bin:$HOME/bin/bun/bin:$PATH"
 C=/work/c; rm -rf $C; git clone -q https://github.com/nemarDatasets/nm000393.git $C || { echo CLONE_FAIL; exit 2; }
 cd $C; git log --oneline -1
 mapfile -t F < <(git ls-files '*_recording-eyetracker_physio.tsv.gz')
