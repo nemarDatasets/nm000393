@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "This dataset provides stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. It reconstructs the per-patient records of the mostwiedzy.pl collection on memory tasks with pupillometry as a single BIDS dataset of 100 runs, with 32 kHz iEEG and 150 Hz eye-tracker data. Of the collection's 17 records, 16 are included. Record MC_004 (doi:10.34808/vjt9-vk46, sub-004) is excluded because its published ieeg.zip is truncated at the source. The participants' spoken-response microphone audio channel is not republished, to protect voice identity; vocalisation event markers are kept.",
-  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from AdTech and PMT depth electrodes (5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz, using a 24-inch screen viewed from about 60 cm. Data were de-identified and converted from MEF3 to BrainVision format, losslessly.",
+  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset aggregates 16 subjects and 100 runs from a collection of per-patient records originally published on mostwiedzy.pl, with 32 kHz iEEG converted losslessly to BrainVision format and 150 Hz eye-tracker data stored as physio files.",
+  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from AdTech and PMT depth electrodes (5-10 mm spacing). Task events were TTL-annotated. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified and converted from MEF3 to BrainVision, with the eye-tracking channels written as physio TSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,25 +38,16 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "pupillometry"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
       "term": "memory"
     },
     {
       "term": "free recall"
     },
     {
-      "term": "paired associates"
+      "term": "pupillometry"
     },
     {
-      "term": "smooth pursuit"
-    },
-    {
-      "term": "anti-saccade"
+      "term": "eye tracking"
     },
     {
       "term": "Epilepsy",
@@ -192,5 +183,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "69594f75b9a9efe6c446aaa4a066f2c7b9e1f639761b8ee01a58c81793ee200a"
+  "source_hash": "77de10ca5b2c5ed3b91d715c276346d3fac2ba7d82e8c6f8739151bd6f98c135"
 }
