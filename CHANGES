@@ -1,6 +1,7 @@
 1.0.3 2026-11-26
   - Coarsened 100 acq_time clock timestamps across 16 scans.tsv file(s) to YYYY-01-01T00:00:00 (dates had been set to
     1 January on 2026-10-13; only the year is kept, no time of day).
+  - 2026-12-21 NEMAR admin edits (no recording or event file changed): removed the source ieeg.zip archives (MEF3 sessions with speech audio), their receipts, plans and SHA256SUMS from sourcedata (sourcedata/README.md updated); README title set to the dataset Name; README Conversion notes and the 1.0.3 entry above corrected to the released acq_time format (YYYY-01-01T00:00:00); machine-specific paths in code/ replaced with placeholders and a login-like prefix removed from code/ file names (references updated).
 
 1.0.2 2026-11-26
   - Privacy hygiene: replaced the personal Voyager home path of the tool directory with `$HOME/bin` in `code/physio_nm000393.sh` (PATH line) and `code/PATHS.md`; no data changed.
