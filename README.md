@@ -1,4 +1,4 @@
-# Intracranial EEG with pupillometry during memory and eye-movement tasks (Kucewicz lab collection)
+# Intracranial EEG with pupillometry during memory and eye-movement tasks
 
 Stereo-EEG from epilepsy patients undergoing invasive monitoring (Mayo Clinic, Rochester MN, USA) performing a battery
 of tasks with simultaneous gaze tracking and pupillometry: free recall (FR),
