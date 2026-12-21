@@ -1,3 +1,8 @@
+1.0.4 2026-12-21
+  - Added official CC-BY-4.0 LICENSE file.
+  - Added October 2026 CHANGES entries below; replaced remaining `/work/` path strings in `code/` with placeholders and
+    updated dataset Name in `code/` finalization scripts.
+
 1.0.3 2026-11-26
   - Coarsened 100 acq_time clock timestamps across 16 scans.tsv file(s) to YYYY-01-01T00:00:00 (dates had been set to
     1 January on 2026-10-13; only the year is kept, no time of day).
@@ -16,3 +21,9 @@
   - electrodes.tsv (sub-017, sub-021, sub-023): x/y/z n/a for the 25 contact _10 rows that had exactly the position of
     their shaft's _01 row; code/fix_nm000393.py applies the same rule. Receipt
     code/receipts/2026-11-05_duplicate-runs-contact-10.md.
+
+0.1.0 2026-10-17
+  - Saturated channels (>20% at Neuralynx 16-bit +/-1000 uV limit) marked `status=bad` in `channels.tsv` and post-signal
+    events removed from `events.tsv` (see README, "Saturated channels and events after the end").
+  - Eye-tracker physio timing/int32-max notes, electrode (0,0,0) -> n/a and ACPC -> Other coordinate fixes, and removal of
+    13,932 duplicate unlabelled TTL rows in `events.tsv` (see README, "Eye-tracker files, coordinates and event rows").

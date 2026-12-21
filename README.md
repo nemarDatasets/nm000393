@@ -150,7 +150,7 @@ Events that start after the end of the data were removed from events.tsv (they c
 
 ## Eye-tracker files, coordinates and event rows (Oct 2026)
 **Eye-tracker files.** The `*_recording-eyetracker_physio.tsv.gz` files are not on a regular 150 Hz grid: per file, the number
-of rows is 7-104 % (median 65 %) of 150 Hz x the iEEG run duration (all 100 files, Voyager Job,
+of rows is 7-104 % (median 65 %) of 150 Hz x the iEEG run duration (all 100 files, batch run,
 `code/physio_nm000393.py`). The source gives no per-sample time for these rows, so row k is not at
 k/150 s, and the gaze and pupil traces cannot be put on the iEEG clock from these files (an external review also found that
 the gaze does not follow the cued saccades). In 23 files some values lie at or just below 2147483647, the int32 maximum;

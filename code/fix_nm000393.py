@@ -2,7 +2,7 @@
 """Julien-feedback fixes for NEMAR nm000393 (Oct 2026, external review by J. Gadonneix). Text files only; idempotent.
 
   item 1  eye-tracker physio: README section + column descriptions (sample counts vs 150 Hz x run duration, values near the
-          int32 maximum). Numbers from code/physio_nm000393.py (Voyager Job, 100 of 100 files, sha256 == annex keys),
+          int32 maximum). Numbers from code/physio_nm000393.py (batch run, 100 of 100 files, sha256 == annex keys),
           passed as <physio.json>.
   item 2  electrodes: rows at exactly (0, 0, 0) -> x/y/z n/a; sub-019..sub-024 (contacts up to hundreds of mm from the origin)
           coordsystem ACPC -> Other with the evidence in iEEGCoordinateSystemDescription. Values otherwise unchanged.
@@ -101,7 +101,7 @@ if MARK not in r:
 
 {MARK}
 **Eye-tracker files.** The `*_recording-eyetracker_physio.tsv.gz` files are not on a regular 150 Hz grid: per file, the number
-of rows is {100 * min(rat):.0f}-{100 * max(rat):.0f} % (median {100 * statistics.median(rat):.0f} %) of 150 Hz x the iEEG run duration (all 100 files, Voyager Job,
+of rows is {100 * min(rat):.0f}-{100 * max(rat):.0f} % (median {100 * statistics.median(rat):.0f} %) of 150 Hz x the iEEG run duration (all 100 files, batch run,
 `code/physio_nm000393.py`). The source gives no per-sample time for these rows, so row k is not at
 k/150 s, and the gaze and pupil traces cannot be put on the iEEG clock from these files (an external review also found that
 the gaze does not follow the cued saccades). In {nnear} files some values lie at or just below 2147483647, the int32 maximum;

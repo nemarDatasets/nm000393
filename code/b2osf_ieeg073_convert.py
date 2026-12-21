@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from b2osf_bv import write_bv_codes  # noqa: E402
 
 PW = os.environ.get("MEF_PASSWORD", "")  # published by the data authors (gitlab.com/brainandmindlab/memory_encoding, mef_pwd); not repeated in this shipped copy
-W = "<WORK_ROOT>/work/IEEG073"
+W = "<WORK_ROOT>/<IEEG073_DIR>"
 mc = sys.argv[1]
 X = f"{W}/extract/{mc}/ieeg"
 rep = {"mc": mc, "runs": {}}

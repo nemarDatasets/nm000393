@@ -9,7 +9,7 @@ import re
 import sys
 
 R = "<WORK_ROOT>"
-W = f"{R}/work/IEEG073"
+W = f"{R}/<IEEG073_DIR>"
 B = f"{W}/bids"
 man = json.load(open(f"{R}/source_metadata/b2osf/mw_manifest.json"))
 reps = {os.path.basename(p)[:-5]: json.load(open(p)) for p in glob.glob(f"{W}/convert_reports/*.json")}
@@ -53,7 +53,7 @@ wj(f"{B}/participants.json", {
     "psychiatric_comorbidity": {"Description": "Psychiatry column of Cimbalnik et al. 2022, Table 1"},
 })
 wj(f"{B}/dataset_description.json", {
-    "Name": "Intracranial EEG with pupillometry during memory and eye-movement tasks (Kucewicz lab, mostwiedzy.pl MC_00xx collection)",
+    "Name": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
     "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-4.0",
     "Authors": ["Jan Cimbalnik", "Jaromir Dolezal", "Cagdas Topcu", "Michal Lech", "Victoria S. Marks", "Boney Joseph", "Martin Dobias",
                 "Jamie Van Gompel", "Gregory Worrell", "Michal T. Kucewicz"],
