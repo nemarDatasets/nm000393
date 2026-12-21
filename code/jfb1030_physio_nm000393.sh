@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # S5-G1 nm000393: fetch the 100 eye-tracker physio files (nemar dataset get, read-only) and measure sample counts / saturation.
 set -uo pipefail
-R=/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005; H=$R/harness; G=$R/work/jfb1030/S5/work/G1/nm000393
+R="<WORK_ROOT>"; H=$R/harness; G="<JOB_DIR>"
 source $H/laneM_env.sh >/dev/null 2>&1; laneM_setup_home >/dev/null 2>&1
 export PATH="$HOME/bin:$HOME/bin/bun/bin:$PATH"
-C=/work/c; rm -rf $C; git clone -q https://github.com/nemarDatasets/nm000393.git $C || { echo CLONE_FAIL; exit 2; }
+C="<CLONE_DIR>"; rm -rf $C; git clone -q https://github.com/nemarDatasets/nm000393.git $C || { echo CLONE_FAIL; exit 2; }
 cd $C; git log --oneline -1
 mapfile -t F < <(git ls-files '*_recording-eyetracker_physio.tsv.gz')
 echo "physio files ${#F[@]}"

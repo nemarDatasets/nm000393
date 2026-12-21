@@ -8,7 +8,7 @@ import os
 import re
 import sys
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
+R = "<WORK_ROOT>"
 W = f"{R}/work/IEEG073"
 B = f"{W}/bids"
 man = json.load(open(f"{R}/source_metadata/b2osf/mw_manifest.json"))

@@ -22,14 +22,14 @@ import sys
 
 import numpy as np
 
-sys.path.insert(0, "/work/pylib")
+sys.path.insert(0, "<PYLIB_DIR>")
 from pymef.mef_session import MefSession  # noqa: E402
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from b2osf_bv import write_bv_codes  # noqa: E402
 
 PW = os.environ.get("MEF_PASSWORD", "")  # published by the data authors (gitlab.com/brainandmindlab/memory_encoding, mef_pwd); not repeated in this shipped copy
-W = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/work/IEEG073"
+W = "<WORK_ROOT>/work/IEEG073"
 mc = sys.argv[1]
 X = f"{W}/extract/{mc}/ieeg"
 rep = {"mc": mc, "runs": {}}
