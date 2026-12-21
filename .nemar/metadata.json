@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset reconstructs 16 patient records (16 subjects, 100 runs) from the mostwiedzy.pl collection, with iEEG sampled at 32 kHz and eye-tracker data at 150 Hz.",
-  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch screen (1680x1050 px) viewed from about 60 cm. Data were converted from MEF3 to BrainVision format losslessly, and the eye-tracker channels were stored as physio TSV files.",
+  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset reconstructs 16 subjects (100 runs) from 16 of the 17 per-patient records in the mostwiedzy.pl collection. The record for sub-004 (doi:10.34808/vjt9-vk46) is excluded because its source archive is truncated. The accompanying data descriptor (Cimbalnik et al. 2022, Sci Data 9:6) covers sub-003..sub-012 only.",
+  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz. Participants viewed a 24-inch screen (1680x1050 px) from about 60 cm. Data were converted from MEF3 to BrainVision format losslessly, and the eye-tracker channels were written as physio TSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,6 +41,12 @@
       "term": "memory"
     },
     {
+      "term": "pupillometry"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
       "term": "free recall"
     },
     {
@@ -51,12 +57,6 @@
     },
     {
       "term": "anti-saccade"
-    },
-    {
-      "term": "pupillometry"
-    },
-    {
-      "term": "eye tracking"
     },
     {
       "term": "Epilepsy",
@@ -191,5 +191,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8ed91e4a854205e5c29ce15e4436327021045d64974ad17a7beae92cec8a8fcf"
+  "source_hash": "6b735938055268b1b491d979e0ec15d565f7dec3eeab90f6b41100266d5996d9"
 }
