@@ -21,12 +21,14 @@ viewing distance about 60 cm. Data were de-identified by the authors during conv
 ## Conversion
 - Source per run: MEF3 session (`*_ieeg.mefd`, password-protected; the password is published by the authors in their public
   analysis code) plus BIDS sidecars. The MEF files are **not** republished here: their decrypted metadata contain real
-  recording timestamps and a site/subject field.
+  recording timestamps and a site/subject field. Neither are the source `ieeg.zip` archives that hold them (see
+  `sourcedata/README.md`).
 - `*_ieeg.vhdr/.eeg/.vmrk`: all 32 kHz channels, stored as the original MEF integer codes with resolution = MEF units
   conversion factor (uV) of each channel; lossless (verified on random windows of every run). INT_16 where all codes fit.
 - `*_recording-eyetracker_physio.tsv.gz/.json`: the 150 Hz eye-tracker channels (left/right pupil size and gaze, screen
   coordinates), values as decoded from MEF, StartTime 0 = first iEEG sample per the MEF time base.
-- `*_scans.tsv` acq_time: year and month of the recording with day set to 01 (time of day kept); no other dates.
+- `*_scans.tsv` acq_time: year of the recording only, written as YYYY-01-01T00:00:00 (month, day and time of day not kept); no
+  other dates.
 - **Speech audio left out:** free-recall/paired-associate runs contain a 44.1 kHz microphone channel with the participants'
   spoken responses. It is identifying voice (not pitch-shifted) and the source exposes it only inside password-protected
   MEF files, so it is not republished here (channels listed per run in the conversion reports). Event markers of the
