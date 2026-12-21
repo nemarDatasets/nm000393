@@ -14,8 +14,8 @@ replaced by placeholders on 2026-12-21 (NEMAR admin edit; earlier, on 2026-11-26
 | `code/fixups_ieeg073_finalize.py` | 13 | `<WORK_ROOT>` | campaign root on Voyager (`R`); replace with your own working directory |
 | `code/fixups_ieeg073_finalize.py` | 14 | `{R}/work/IEEG073` | campaign work directory (`W`) under `<WORK_ROOT>` |
 | `code/fixups_ieeg073_finalize.py` | 74 | `harness/b2osf_ieeg073_convert.py` | shipped here as `code/b2osf_ieeg073_convert.py` |
-| `code/jfb1030_physio_nm000393.sh` | 4 | `<WORK_ROOT>` | campaign root on Voyager (`$R`); replace with your own working directory |
-| `code/jfb1030_physio_nm000393.sh` | 4 | `<JOB_DIR>` | job output directory (`$G`); any working directory works |
-| `code/jfb1030_physio_nm000393.sh` | 6 | `$HOME/bin` | tool install directory on Voyager (binaries such as deno/bids-validator); use your own installation |
-| `code/jfb1030_physio_nm000393.sh` | 6 | `$HOME/bin/bun/bin` | tool install directory on Voyager (binaries such as deno/bids-validator); use your own installation |
-| `code/jfb1030_physio_nm000393.sh` | 7 | `<CLONE_DIR>` | scratch directory inside the Kubernetes Job (emptyDir) for the dataset clone; any temporary directory works |
+| `code/physio_nm000393.sh` | 4 | `<WORK_ROOT>` | campaign root on Voyager (`$R`); replace with your own working directory |
+| `code/physio_nm000393.sh` | 4 | `<JOB_DIR>` | job output directory (`$G`); any working directory works |
+| `code/physio_nm000393.sh` | 6 | `$HOME/bin` | tool install directory on Voyager (binaries such as deno/bids-validator); use your own installation |
+| `code/physio_nm000393.sh` | 6 | `$HOME/bin/bun/bin` | tool install directory on Voyager (binaries such as deno/bids-validator); use your own installation |
+| `code/physio_nm000393.sh` | 7 | `<CLONE_DIR>` | scratch directory inside the Kubernetes Job (emptyDir) for the dataset clone; any temporary directory works |

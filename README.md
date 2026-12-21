@@ -151,7 +151,7 @@ Events that start after the end of the data were removed from events.tsv (they c
 ## Eye-tracker files, coordinates and event rows (Oct 2026)
 **Eye-tracker files.** The `*_recording-eyetracker_physio.tsv.gz` files are not on a regular 150 Hz grid: per file, the number
 of rows is 7-104 % (median 65 %) of 150 Hz x the iEEG run duration (all 100 files, Voyager Job,
-`code/jfb1030_physio_nm000393.py`). The source gives no per-sample time for these rows, so row k is not at
+`code/physio_nm000393.py`). The source gives no per-sample time for these rows, so row k is not at
 k/150 s, and the gaze and pupil traces cannot be put on the iEEG clock from these files (an external review also found that
 the gaze does not follow the cued saccades). In 23 files some values lie at or just below 2147483647, the int32 maximum;
 treat them as invalid. Use these files for whole-run summaries only. `SamplingFrequency` 150 is the
@@ -179,5 +179,5 @@ marker), a free-recall label in an anti-saccade run; it is kept as in the source
   rows) had exactly the x, y and z of the shaft's `_01` contact in `electrodes.tsv`, while `anatomy_structure` differs in
   23 of these 25 pairs. Two contacts of one shaft cannot share a position, and none of the files read for this check (this
   dataset's `electrodes.tsv`, `coordsystem.json`, README and `code/`) says which row is right, so the x/y/z of the 25 `_10`
-  rows are n/a (`code/jfb1030_fix_nm000393.py`); their other columns are as released.
+  rows are n/a (`code/fix_nm000393.py`); their other columns are as released.
 - Receipt for both points: `code/receipts/2026-11-05_duplicate-runs-contact-10.md`.

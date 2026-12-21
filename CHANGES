@@ -3,7 +3,7 @@
     1 January on 2026-10-13; only the year is kept, no time of day).
 
 1.0.2 2026-11-26
-  - Privacy hygiene: replaced the personal Voyager home path of the tool directory with `$HOME/bin` in `code/jfb1030_physio_nm000393.sh` (PATH line) and `code/PATHS.md`; no data changed.
+  - Privacy hygiene: replaced the personal Voyager home path of the tool directory with `$HOME/bin` in `code/physio_nm000393.sh` (PATH line) and `code/PATHS.md`; no data changed.
 
 1.0.1 2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Intracranial EEG with pupillometry during memory and eye-movement tasks'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
@@ -13,5 +13,5 @@
   - README 'Known issues': sub-012 FR run-01/run-02, sub-012 PAL run-01/run-02 and sub-017 SP run-01/run-02 are
     byte-identical (same .eeg git-annex key, identical sidecars); both runs of each pair are kept.
   - electrodes.tsv (sub-017, sub-021, sub-023): x/y/z n/a for the 25 contact _10 rows that had exactly the position of
-    their shaft's _01 row; code/jfb1030_fix_nm000393.py applies the same rule. Receipt
+    their shaft's _01 row; code/fix_nm000393.py applies the same rule. Receipt
     code/receipts/2026-11-05_duplicate-runs-contact-10.md.

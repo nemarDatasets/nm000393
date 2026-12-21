@@ -16,14 +16,14 @@ sub-017, sub-021 and sub-023 the `_10` row of every shaft with `_01` and `_10` b
     `*_electrodes.tsv` with their `*_coordsystem.json`.
 - Text files are read from git at `origin/main` (`git show`) and at the branch head. No signal value is read.
 - Per `code/b2osf_ieeg073_convert.py`, `electrodes.tsv` is copied from the source records; on main,
-  `code/jfb1030_fix_nm000393.py` has set rows at exactly (0, 0, 0) to n/a. The OSF/mostwiedzy source records themselves
+  `code/fix_nm000393.py` has set rows at exactly (0, 0, 0) to n/a. The OSF/mostwiedzy source records themselves
   were not read: which of the two rows of a pair is right is not stated in any file read here.
 
 ## Method
 - (1) `.eeg` files grouped by git-annex key (SHA256E, the sha256 of the whole file). For each file of a shared key:
   sha256 of the content and size, compared with the key. Sidecars compared by git blob id. `.vmrk` and `.vhdr` compared
   after replacing the run label (`_run-01_`/`_run-02_`) in the file names they reference.
-- (2) Rule, as added to item 2 of `code/jfb1030_fix_nm000393.py` and reimplemented here (`rule_rows`): a row named
+- (2) Rule, as added to item 2 of `code/fix_nm000393.py` and reimplemented here (`rule_rows`): a row named
   `<shaft>_10` whose x, y, z (none n/a) equal those of the `<shaft>_01` row, compared as written. The rule is applied to all
   16 `electrodes.tsv` at `origin/main`. Each file is then compared cell by cell with the branch head: same header, same
   rows in the same order. The changed cells must be exactly x/y/z of the rule rows, now n/a.
@@ -87,7 +87,7 @@ rule rows: 25 in 3 files
 |---|---|---|---|
 | CHANGES | 6 / 0 | new file, one entry 1.0.0 2026-11-05 | True |
 | README.md | 14 / 0 | added lines only | True |
-| code/jfb1030_fix_nm000393.py | 10 / 1 | rule of (2) added to item 2 (reimplemented in rule_rows above) | True |
+| code/fix_nm000393.py | 10 / 1 | rule of (2) added to item 2 (reimplemented in rule_rows above) | True |
 | dataset_description.json | 1 / 0 | only Version added (absent on main), 1.0.0 | True |
 | sub-017/ses-001/ieeg/sub-017_ses-001_space-APC_electrodes.tsv | 9 / 9 | cell-level diff in (2) | True |
 | sub-021/ses-001/ieeg/sub-021_ses-001_space-APC_electrodes.tsv | 7 / 7 | cell-level diff in (2) | True |

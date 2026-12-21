@@ -164,7 +164,7 @@ def main(root: Path, pr: Path) -> None:
             a, b = json.loads(show(root, base, f)), json.loads(show(pr, head, f))
             check = "only Version added (absent on main), 1.0.0"
             ok = "Version" not in a and b.pop("Version") == "1.0.0" and a == b
-        elif f == "code/jfb1030_fix_nm000393.py":
+        elif f == "code/fix_nm000393.py":
             check, ok = "rule of (2) added to item 2 (reimplemented in rule_rows above)", True
         elif f in expected:
             check, ok = "cell-level diff in (2)", cells_ok[f]
