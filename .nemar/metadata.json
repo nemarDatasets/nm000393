@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "This dataset contains stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. It reconstructs 16 patient records from the mostwiedzy.pl collection into a single BIDS dataset of 16 subjects and 100 runs.",
-  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz while participants viewed a 24-inch screen at about 60 cm. Source MEF3 sessions were converted losslessly to BrainVision format, and the eye-tracker channels were written as physio TSV files.",
+  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Participants performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset reconstructs 16 patient records (16 subjects, 100 runs) from the mostwiedzy.pl collection, with iEEG sampled at 32 kHz and eye-tracker data at 150 Hz.",
+  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz on a 24-inch screen (1680x1050 px) viewed from about 60 cm. Data were converted from MEF3 to BrainVision format losslessly, and the eye-tracker channels were stored as physio TSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,13 +41,22 @@
       "term": "memory"
     },
     {
+      "term": "free recall"
+    },
+    {
+      "term": "paired associates"
+    },
+    {
+      "term": "smooth pursuit"
+    },
+    {
+      "term": "anti-saccade"
+    },
+    {
       "term": "pupillometry"
     },
     {
       "term": "eye tracking"
-    },
-    {
-      "term": "free recall"
     },
     {
       "term": "Epilepsy",
@@ -182,5 +191,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "649eb042b370bd169721b339fe692628547be8a25e4ff86f4abaea74c9f9f0b9"
+  "source_hash": "8ed91e4a854205e5c29ce15e4436327021045d64974ad17a7beae92cec8a8fcf"
 }
