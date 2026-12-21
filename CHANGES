@@ -1,4 +1,6 @@
 1.0.4 2026-12-21
+  - Removed sourcedata/ (its README on the source archives); the source is available from the upstream mostwiedzy.pl
+    records (record and DOI per subject in participants.tsv). README Conversion note updated.
   - Added official CC-BY-4.0 LICENSE file.
   - Added October 2026 CHANGES entries below; replaced remaining `/work/` path strings in `code/` with placeholders and
     updated dataset Name in `code/` finalization scripts.
