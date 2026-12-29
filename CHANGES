@@ -1,4 +1,6 @@
 1.0.4 2026-12-21
+  - Channel counts in all 100 *_ieeg.json files corrected to the channel tables and recordings: SEEGChannelCount was 0 in 81
+    of them, and MiscChannelCount counted 8 or 9 eye-tracker and voice channels of the source that are not in the recordings.
   - Removed sourcedata/ (its README on the source archives); the source is available from the upstream mostwiedzy.pl
     records (record and DOI per subject in participants.tsv). README Conversion note updated.
   - Added official CC-BY-4.0 LICENSE file.
