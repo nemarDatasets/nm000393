@@ -19,20 +19,16 @@ i4tracking eye tracker (Medicton) at up to 150 Hz (gaze coordinates in px, pupil
 viewing distance about 60 cm. Data were de-identified by the authors during conversion to MEF3.
 
 ## Conversion
-- Source per run: MEF3 session (`*_ieeg.mefd`, password-protected; the password is published by the authors in their public
-  analysis code) plus BIDS sidecars. The MEF files are **not** republished here: their decrypted metadata contain real
-  recording timestamps and a site/subject field. Neither are the source `ieeg.zip` archives that hold them; they are available from the
-  mostwiedzy.pl records (record and DOI per subject in participants.tsv).
+- Source per run: MEF3 session (`*_ieeg.mefd`) plus BIDS sidecars. The source files are not part of this copy;
+  participants.tsv gives the source record and DOI per subject.
 - `*_ieeg.vhdr/.eeg/.vmrk`: all 32 kHz channels, stored as the original MEF integer codes with resolution = MEF units
   conversion factor (uV) of each channel; lossless (verified on random windows of every run). INT_16 where all codes fit.
 - `*_recording-eyetracker_physio.tsv.gz/.json`: the 150 Hz eye-tracker channels (left/right pupil size and gaze, screen
   coordinates), values as decoded from MEF, StartTime 0 = first iEEG sample per the MEF time base.
 - `*_scans.tsv` acq_time: year of the recording only, written as YYYY-01-01T00:00:00 (month, day and time of day not kept); no
   other dates.
-- **Speech audio left out:** free-recall/paired-associate runs contain a 44.1 kHz microphone channel with the participants'
-  spoken responses. It is identifying voice (not pitch-shifted) and the source exposes it only inside password-protected
-  MEF files, so it is not republished here (channels listed per run in the conversion reports). Event markers of the
-  vocalisations (from the source events.tsv) are kept. Obtain the audio from the mostwiedzy.pl records if needed.
+- **Audio left out:** the microphone channel of the free-recall and paired-associate runs is not part of this copy.
+  Event markers of the vocalisations (from the source events.tsv) are kept.
 - events/channels/electrodes/coordsystem: from the source records (channels.tsv rows of the excluded audio channels dropped). `SamplingFrequency` and `RecordingDuration` in ieeg.json
   were filled from the MEF data (the source sidecars had -1 and 0). The institution postal field was dropped.
 - participants.tsv: source record and DOI per subject; vision aids, interpupillary distance and psychiatric comorbidity from

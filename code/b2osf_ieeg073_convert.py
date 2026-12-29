@@ -3,9 +3,7 @@
 
 usage: b2osf_ieeg073_convert.py <MC_dir_name>   e.g. MC_002_5jn0-ay82
 Source: per record ieeg/ (BIDS-like: *_ieeg.mefd MEF3 sessions, channels/events/electrodes/coordsystem, ieeg.json).
-MEF3 is decrypted with the password the data authors publish in their analysis code
-(gitlab.com/brainandmindlab/memory_encoding, mef_pwd). The decrypted metadata carry real recording timestamps
-(recording_time_offset, GMT offset), the site name and a numeric subject id; MEF files are therefore NOT republished.
+MEF3 is read with pymef; the MEF files are not part of the dataset.
 Output: work/IEEG073/bids/sub-XXX/ses-YYY/ieeg/ with per run
   * *_ieeg.vhdr/.vmrk/.eeg : all 32 kHz channels (SEEG etc.) as INT_32 MEF integer codes x per-channel ufact (lossless),
   * *_recording-pupil_physio.tsv.gz + .json : the 150 Hz eye-tracker channels (px, px2) with their own time base,
@@ -28,7 +26,7 @@ from pymef.mef_session import MefSession  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from b2osf_bv import write_bv_codes  # noqa: E402
 
-PW = os.environ.get("MEF_PASSWORD", "")  # published by the data authors (gitlab.com/brainandmindlab/memory_encoding, mef_pwd); not repeated in this shipped copy
+PW = os.environ.get("MEF_PASSWORD", "")
 W = "<WORK_ROOT>/<IEEG073_DIR>"
 mc = sys.argv[1]
 X = f"{W}/extract/{mc}/ieeg"
@@ -55,8 +53,7 @@ for sess in sorted(f for f in os.listdir(X) if f.endswith(".mefd")):
     chans = {c["name"]: c for c in bi}
     src_ch = tsv(f"{X}/{stem}_channels.tsv")
     fsof = lambda c: float(np.ravel(c["fsamp"])[0])  # noqa: E731
-    # participant speech audio (44.1 kHz microphone channel in FR/PAL runs) is NOT republished: it is identifying voice,
-    # not pitch-shifted, and the source exposes it only inside password-protected MEF files (password only in code).
+    # the microphone channel is left out
     audio = [c for c in bi if fsof(c) > 40000 or any(s in c["name"].upper() for s in ("AUDIO", "MIC", "VOICE", "SOUND"))]
     an = {c["name"] for c in audio}
     fast = [c for c in bi if fsof(c) > 1000 and c["name"] not in an]
