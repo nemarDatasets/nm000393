@@ -5,7 +5,7 @@ of tasks with simultaneous gaze tracking and pupillometry: free recall (FR),
 paired-associate learning (PAL), smooth pursuit (SP) and anti/pro-saccade (AP). This package reconstructs the
 mostwiedzy.pl ("Bridge of Data", Gdansk University of Technology) collection "Invasive electrophysiological patient
 recordings from the human brain during memory tasks with pupilometry" (records MC_002 ... MC_0024, one patient per record,
-16 of its 17 records, license CC BY; see "Excluded source records" below) into one BIDS dataset: 16 subjects, 100 runs.
+16 of its 17 records, license CC BY 4.0; see "License" and "Excluded source records" below) into one BIDS dataset: 16 subjects, 100 runs.
 
 All 16 subjects were recorded at Mayo Clinic (participants.tsv and every `*_ieeg.json` InstitutionName). Wroclaw Medical University appears below only because the mostwiedzy "Ethical papers" field, copied verbatim under "Ethics approval", is identical on every record. The group's Brno (St. Anne's University Hospital) and Wroclaw recordings are a separate dataset, nm000576 (Cimbalnik et al. 2025, EBRAINS), which shares no patients or recordings with this one.
 
@@ -46,6 +46,28 @@ viewing distance about 60 cm. Data were de-identified by the authors during conv
 - `sub-009_ses-001_task-FR_run-02`: LX_04 ends early in the source (27752788 of 54238324 samples, 867.3 of 1694.9 s, same start); left out of this run (and its channels.tsv) so that all other channels keep their full length.
 - `sub-021_ses-001_task-AP_run-01`: channels carry different MEF units conversion factors in the source; each channel keeps its own resolution in the .vhdr (lossless): 0.0122074 uV/code: 2 channels (RC_03, RC_04); 0.0305185 uV/code: 111 channels (RA_01, RA_10, RPO_12, RK_01, RK_02, RK_03, ...); 0.152593 uV/code: 15 channels (RB_04, RB_05, RB_06, RB_07, RB_08, RB_09, ...).
 - `sub-021_ses-001_task-SP_run-01`: channels carry different MEF units conversion factors in the source; each channel keeps its own resolution in the .vhdr (lossless): 0.0122074 uV/code: 2 channels (RC_03, RC_04); 0.0305185 uV/code: 111 channels (RA_01, RA_10, RPO_12, RK_01, RK_02, RK_03, ...); 0.152593 uV/code: 15 channels (RB_04, RB_05, RB_06, RB_07, RB_08, RB_09, ...).
+
+## License
+This dataset is shared under CC BY 4.0 (`LICENSE`). On 2026-12-21 the License field on the mostwiedzy.pl page of each of
+the 16 source records read "CC BY Attribution", with a link to https://creativecommons.org/licenses/by/4.0. DataCite
+lists no license for these records. Source record of each subject:
+
+- sub-002: https://doi.org/10.34808/5jn0-ay82
+- sub-003: https://doi.org/10.34808/gt4x-vp55
+- sub-005: https://doi.org/10.34808/927n-k894
+- sub-006: https://doi.org/10.34808/9f64-hj06
+- sub-007: https://doi.org/10.34808/swvv-xy65
+- sub-008: https://doi.org/10.34808/vwen-sc09
+- sub-009: https://doi.org/10.34808/dcb2-f051
+- sub-010: https://doi.org/10.34808/3dbw-w139
+- sub-011: https://doi.org/10.34808/hf2p-8j17
+- sub-012: https://doi.org/10.34808/1f05-ec69
+- sub-017: https://doi.org/10.34808/vebc-sp72
+- sub-019: https://doi.org/10.34808/jqdt-6g23
+- sub-020: https://doi.org/10.34808/dy4m-1k48
+- sub-021: https://doi.org/10.34808/yc7d-bc55
+- sub-023: https://doi.org/10.34808/dbza-ff02
+- sub-024: https://doi.org/10.34808/tnh7-qp05
 
 ## Excluded source records
 - MC_004_vjt9-vk46 (doi:10.34808/vjt9-vk46): the published ieeg.zip (25.8 GB, S3 ETag 466fb19ffc08bd2d511cff17553dc934-52) is truncated at the source. Its zip64 end-of-central-directory records point exactly 536870912 bytes (one 512 MiB upload part) beyond the end of the file; 70 of its 5436 members lie in the missing block and the archive cannot be opened as a whole. Two independent downloads were byte-identical and match the published ETag, so the damage is in the deposited file, not in our copy. The record (sub-004) is left out; it can be added if the depositors replace the file.

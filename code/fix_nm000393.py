@@ -82,8 +82,8 @@ print("item 2: zero rows", zero, "far", {k: (a, b, round(c)) for k, (a, b, c) in
 # ---- item 1: physio ----
 P = json.load(open(PH, encoding="utf-8"))
 rat = [r["ratio"] for r in P if r.get("ratio")]
-mx = max(r["max_abs"] for r in P if "max_abs" in r)
-nnear = sum(1 for r in P if r.get("max_abs", 0) > 2.147e9)
+mx = max(r["max_abs"] for r in P if r.get("max_abs") is not None)
+nnear = sum(1 for r in P if (r.get("max_abs") or 0) > 2.147e9)
 NOTE = (". Rows are not evenly spaced in time: the files hold 7-104 % (median {:.0f} %) of 150 Hz x run duration, so row k is not "
         "at k/150 s and the gaze/pupil samples cannot be placed on the iEEG clock from this file alone. Values near 2147483647 "
         "(the int32 maximum) are invalid samples. See README, Eye-tracker files.").format(100 * statistics.median(rat))
