@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "Stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The dataset consolidates per-patient records from the mostwiedzy.pl collection into one BIDS dataset with 100 runs.",
-  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded with an i4tracking eye tracker (Medicton) at up to 150 Hz. Stimuli were shown on a 24-inch screen (1680x1050 px) at about 60 cm viewing distance. Data were converted from MEF3 to BrainVision format losslessly.",
+  "description": "This dataset contains stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. It is a BIDS reconstruction of the mostwiedzy.pl per-patient collection of memory task recordings, comprising 100 runs of 32 kHz iEEG and 150 Hz gaze and pupil signals.",
+  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded at up to 150 Hz with an i4tracking eye tracker (Medicton) on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified and converted from MEF3 to BrainVision format, with the eye-tracker channels stored as physio TSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,13 +38,13 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "memory"
+    },
+    {
       "term": "pupillometry"
     },
     {
       "term": "eye tracking"
-    },
-    {
-      "term": "memory"
     },
     {
       "term": "free recall"
@@ -182,5 +182,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1fa6038a466343a21b18bb99f0381f997fa291d7a491e5055436658037244b15"
+  "source_hash": "e2f5ca72fb7a73523d4b807e46212ed14b6aed40fda81d9fb81a336129602943"
 }
