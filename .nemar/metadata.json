@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Intracranial EEG with pupillometry during memory and eye-movement tasks",
-  "description": "This dataset contains stereo-EEG recordings from 16 epilepsy patients undergoing invasive monitoring at Mayo Clinic, with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. It is a BIDS reconstruction of the mostwiedzy.pl per-patient collection of memory task recordings, comprising 100 runs of 32 kHz iEEG and 150 Hz gaze and pupil signals.",
-  "methods_description": "Intracranial EEG was recorded at 32 kHz with a Neuralynx amplifier from depth electrodes (AdTech, PMT; 5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded at up to 150 Hz with an i4tracking eye tracker (Medicton) on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Data were de-identified and converted from MEF3 to BrainVision format, with the eye-tracker channels stored as physio TSV files.",
+  "description": "Stereo-EEG recordings from epilepsy patients undergoing invasive monitoring at Mayo Clinic, acquired with simultaneous eye tracking and pupillometry. Patients performed free recall, paired-associate learning, smooth pursuit and anti/pro-saccade tasks. The BIDS dataset reconstructs 16 per-patient records (100 runs) from the mostwiedzy.pl collection of memory-task recordings, with iEEG sampled at 32 kHz and 150 Hz eye-tracker physiology.",
+  "methods_description": "iEEG was recorded at 32 kHz with a Neuralynx amplifier from AdTech and PMT depth electrodes (5-10 mm spacing), with TTL-annotated task events. Gaze and pupil size were recorded at up to 150 Hz with an i4tracking eye tracker (Medicton) on a 24-inch 1680x1050 px screen at about 60 cm viewing distance. Original MEF3 sessions were losslessly converted to BrainVision format, and the eye-tracker channels were stored as physio TSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,12 +47,24 @@
       "term": "eye tracking"
     },
     {
-      "term": "free recall"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "free recall"
+    },
+    {
+      "term": "saccades"
+    },
+    {
+      "term": "paired associates"
+    },
+    {
+      "term": "smooth pursuit"
+    },
+    {
+      "term": "anti-saccade"
     }
   ],
   "related_identifiers": [
@@ -182,5 +194,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e2f5ca72fb7a73523d4b807e46212ed14b6aed40fda81d9fb81a336129602943"
+  "source_hash": "b8c7b5445e0540a3fbef97a95a9cf2775920c6f3c5b3451bd1feac51ac0933ff"
 }
