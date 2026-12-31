@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000393-blue)](https://doi.org/10.82901/nemar.nm000393)
+
 # Intracranial EEG with pupillometry during memory and eye-movement tasks
 
 Stereo-EEG from epilepsy patients undergoing invasive monitoring (Mayo Clinic, Rochester MN, USA) performing a battery
