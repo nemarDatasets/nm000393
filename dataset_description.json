@@ -127,5 +127,6 @@
       "Name": "NEMAR iEEG curation campaign: harness/b2osf_ieeg073_convert.py + b2osf_ieeg073_finalize.py",
       "Description": "MEF3 sessions decoded with pymef and written as BrainVision integer codes x MEF ufact (lossless); 150 Hz eye-tracker channels as physio TSV; source sidecars kept."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000393"
 }
